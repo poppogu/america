@@ -4,7 +4,9 @@ import {Notes,NotePage,NoteIndex} from './notes'
 import {days,weeks,gear,tasks,photos,budget,points,boundaries} from './trip.json'
 import './style.css'
 import {DestinationIndex,DestinationPage} from './DestinationPages'
-import {WeekMap} from './WeekMap'
+import {DayMap,WeekMap} from './WeekMap'
+import {decodeRoute,routesForDay} from './routes'
+import {DayStays,StaysIndex} from './Stays'
 import {Fragment} from "react"
 import {StopGuide,StopPhotos} from './StopGuide'
 
@@ -16,21 +18,25 @@ function useStored(key:string,initial:string){
 }
 
 function RouteMap(){
-  const edges=[0,5,13,21,30]
   const xy=([x,y]:(number|string)[])=>[60+(+x+124.7)*45,46+(42.8- +y)*48]
   return <article><b>ROUTE OVERVIEW</b><h2>西部5州を一周する</h2>
     {weeks.map((w,i)=><button key={w.start} onClick={()=>{location.hash='map'+(i+1)}}>Week {i+1} ↗</button>)}
     <svg viewBox="0 0 1000 570" role="img" aria-label="ロサンゼルス発着の周遊ルート概略図">
       {boundaries.map((b,i)=><polygon key={i} points={b.map(xy).join(' ')} fill="#f6e6c9" stroke="#baa88a"/>)}
-      {weeks.map((_,i)=><polyline key={i} points={points.slice(edges[i],edges[i+1]+1).map(xy).join(' ')}
-        fill="none" stroke={['#167791','#34724d','#bd4d1a','#73518a'][i]} strokeWidth="5"/>)}
+      {days.map((_,i)=>{
+        const route=routesForDay(i+1)[0]
+        if(!route) return null
+        const week=weeks.filter(w=>w.start<=i+1).length-1
+        return <polyline key={i} points={decodeRoute(route.line).map(xy).join(' ')}
+          fill="none" stroke={['#167791','#34724d','#bd4d1a','#73518a'][week]} strokeWidth="5"/>
+      })}
       {points.slice(0,-1).map((p,i)=>{
         const [x,y]=xy(p)
         return <g key={i}><circle cx={x} cy={y} r="5"/>
           {([0,5,6,8,10,13,14,16,19,23,28].includes(i))&&
           <text x={x+ +p[3]} y={y+ +p[4]} textAnchor={+p[3]<0?'end':'start'}>{p[2]}</text>}</g>
       })}
-    </svg>線は経由地を結ぶ概略。実際の道路とは異なります。
+    </svg>色は週ごとの計画経路。週別地図で日を選ぶと経路の詳細を見られます。
   </article>
 }
 
@@ -65,6 +71,9 @@ function Day({n}:{n:number}){
   return <article><b>DAY {pad(n)} / {d.kind}　{d.km} km</b>
     <h2>{d.title}</h2>{days[n-2]?.city??'日本'} → {d.city}
     <p>{d.description}</p><aside>{d.note}</aside>
+    <h3>走行ルートと立ち寄り地図</h3>
+    <DayMap key={n} day={n}/>
+    <DayStays day={n}/>
     <h3>立ち寄り候補と到着地</h3>
     {[...new Set([...d.spots,d.destination])].map(q=><div key={q}><a className="map" href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}>{q} ↗</a></div>)}
     <StopGuide day={n}/>
@@ -114,6 +123,7 @@ function App(){
   if(days[n-1]) page=<Day n={n}/>
   else if(hash==='destinations') page=<DestinationIndex/>
   else if(hash==='stories') page=<NoteIndex kind="story"/>
+  else if(hash==='stays') page=<StaysIndex/>
   else if(hash==='motorcycle') page=<NoteIndex kind="ride"/>
   else if(hash.startsWith('place-')) page=<DestinationPage id={hash.slice(6)}/>
   else if(hash.startsWith('note-')) page=<NotePage id={hash.slice(5)}/>
@@ -121,7 +131,7 @@ function App(){
   return <><nav id="top"><a href="#top">◆ THE WEST LOOP</a>
     {weeks.map((_,i)=><a key={i} href={'#w'+i}>Week {i+1}</a>)}
     <a href="#destinations">立ち寄り先</a><a href="#stories">読み物</a>
-    <a href="#motorcycle">バイク旅</a><a href="#prep">準備</a></nav>
+    <a href="#stays">食事と宿</a><a href="#motorcycle">バイク旅</a><a href="#prep">準備</a></nav>
     {page?<main key={hash}>{page}</main>:<Home/>}</>
 }
 createRoot(document.getElementById('root')!).render(<App/>)

@@ -22,3 +22,11 @@
  .map-card{display:block;padding:12px}.map-card img{width:100%;max-width:none;aspect-ratio:2.6}
  .map-heading select{width:100%}.map-frame{height:clamp(320px,55svh,500px)}.map-links{gap:10px;font-size:13px}
 }
+.weekly-map,.daily-map{margin:24px 0}
+.atlas-body{margin:10px 0}
+.route-picker{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:0;margin:8px 0}
+.route-picker select{min-width:0;max-width:100%;font:inherit;font-size:14px;color:inherit;padding:8px;background:white;border:1px solid #b6b7a5}
+.route-summary{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;border-top:2px solid #285d5c;padding:10px 0}
+.route-summary span{font-size:14px}
+.road-credit{font-size:13px;max-width:80em}
+.road-credit a{text-decoration:underline}

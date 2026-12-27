@@ -1,10 +1,11 @@
 import {useEffect,useRef,useState} from 'react'
 import {destinations,mapUrl} from './destinations'
-import {points} from './trip.json'
+import {days,weeks} from './trip.json'
+import {decodeRoute,directionsLinks,downloadGpx,routesForDay} from './routes'
+import type {Coordinate} from './routes'
 import './map.css'
 
 type XY={x:number,y:number}
-const edges=[0,5,13,21,30]
 const clamp=(v:number,min:number,max:number)=>Math.max(min,Math.min(max,v))
 
 // Normalized Web Mercator, shared by the tile grid, route and marker anchors.
@@ -31,9 +32,12 @@ function layout(anchors:XY[],width:number,height:number){
   })
 }
 
-export function WeekMap({week}:{week:number}){
-  const stops=destinations.filter(s=>s.week===week+1).map(s=>({...s,...project(s.lat,s.lng)}))
-  const route=points.slice(edges[week],edges[week+1]+1).map(([lng,lat])=>project(+lat,+lng))
+type Location = (typeof destinations)[number]
+
+function Atlas({locations,tracks,label}:{locations:Location[],tracks:Coordinate[][],label:string}){
+  const stops=locations.map(s=>({...s,...project(s.lat,s.lng)}))
+  const lines=tracks.map(track=>track.map(([lng,lat])=>project(lat,lng)))
+  const route=lines.flat()
   const frame=useRef<HTMLDivElement>(null)
   const [size,setSize]=useState({width:0,height:0})
   const [view,setView]=useState<(XY&{z:number})|null>(null)
@@ -53,7 +57,7 @@ export function WeekMap({week}:{week:number}){
   const coords=[...route,...stops]
   const xs=coords.map(p=>p.x),ys=coords.map(p=>p.y)
   const l=Math.min(...xs),r=Math.max(...xs),t=Math.min(...ys),b=Math.max(...ys)
-  const fit=Math.max(1,Math.min((w-100)/(r-l),(h-120)/(b-t)))
+  const fit=Math.max(1,Math.min((w-90)/Math.max(r-l,0.00001),(h-100)/Math.max(b-t,0.00001),256*2**14))
   const center=view??{x:(l+r)/2,y:(t+b)/2,z:Math.log2(fit/256)}
   const scale=256*2**center.z
   const screen=(p:XY)=>({x:w/2+(p.x-center.x)*scale,y:h/2+(p.y-center.y)*scale})
@@ -79,14 +83,13 @@ export function WeekMap({week}:{week:number}){
     const p=step>0&&!view?current:center
     setView({x:p.x,y:p.y,z:clamp(center.z+step,Math.log2(fit/256)-1,16)})
   }
-  const line=route.map(screen).map(p=>p.x+','+p.y).join(' ')
-  return <div className="atlas" id={'map'+(week+1)}>
-    <div className="map-heading"><b>WEEK 0{week+1}　/　{stops.length} PINS</b>
+  return <div className="atlas atlas-body">
+    <div className="map-heading"><b>{label}　/　{stops.length}か所</b>
       <select aria-label="立ち寄り先を選択" value={active} onChange={e=>focusStop(+e.target.value)}>
         {stops.map((s,i)=><option key={s.query} value={i}>{i+1}. Day {s.day}　{s.name}</option>)}
       </select>
     </div>
-    <div className="map-frame" ref={frame} role="group" aria-label={'Week '+(week+1)+' の立ち寄り地図'}
+    <div className="map-frame" ref={frame} role="group" aria-label={label+'の地図'}
       onPointerDown={e=>{
         if((e.target as Element).closest('button,a')||!e.isPrimary)return
         drag.current={id:e.pointerId,x:e.clientX+center.x*scale,y:e.clientY+center.y*scale}
@@ -99,9 +102,13 @@ export function WeekMap({week}:{week:number}){
       }}>
       {tiles}
       <svg aria-hidden="true" width={w} height={h}>
-        <polyline points={line} fill="none" stroke="#fff" strokeWidth="6"/>
-        <polyline points={line} fill="none" stroke="#185963" strokeWidth="3.5" strokeDasharray="9 4"/>
-        {route.map((p,i)=><circle key={i} cx={screen(p).x} cy={screen(p).y} r="4" fill="#185963" stroke="white"/>)}
+        {lines.map((track,i)=>{
+          const line=track.map(screen).map(p=>p.x+','+p.y).join(' ')
+          return <g key={i}>
+            <polyline points={line} fill="none" stroke="#fff" strokeWidth="7"/>
+            <polyline points={line} fill="none" stroke="#185963" strokeWidth="4"/>
+          </g>
+        })}
         {pins.map((p,i)=>p&&<g key={i} stroke="#782a18">
           <line x1={anchors[i].x} y1={anchors[i].y} x2={p.x} y2={p.y} strokeWidth="1.6"/>
           <circle cx={anchors[i].x} cy={anchors[i].y} r="3" fill="#fff"/>
@@ -128,6 +135,65 @@ export function WeekMap({week}:{week:number}){
         <a href={mapUrl(current.query)}>Google Maps ↗</a>
       </div></div>
     </div>
-    <div className="map-caption">番号を選んで写真を表示。破線は主な経由地を結ぶ概略で、ピンは見学場所・入口などの目安です。</div>
+    <div className="map-caption">番号を選ぶと写真とスポットの詳細を表示します。</div>
+  </div>
+}
+
+const restrictions: Record<number, {label:string,url:string}> = {
+  5:{label:'Caltrans・州道1号の通行状況',url:'https://roads.dot.ca.gov/?lang=en&roadnumber=1'},
+  9:{label:'NPS・ヨセミテの道路状況',url:'https://www.nps.gov/yose/planyourvisit/conditions.htm'},
+  10:{label:'NPS・タイオガロードとヨセミテの道路状況',url:'https://www.nps.gov/yose/planyourvisit/conditions.htm'},
+  18:{label:'COtrip・US-550の道路状況',url:'https://www.cotrip.org/'},
+  22:{label:'NPS・ザイオンの通行状況',url:'https://www.nps.gov/zion/planyourvisit/conditions.htm'},
+  26:{label:'NPS・ジョシュアツリーの現況',url:'https://www.nps.gov/jotr/planyourvisit/conditions.htm'},
+}
+
+export function WeekMap({week}:{week:number}){
+  const [day,setDay]=useState(0)
+  const weekDays=days.slice(weeks[week].start-1,(weeks[week+1]?.start??days.length+1)-1)
+  const weekRoutes=weekDays.flatMap((_,i)=>routesForDay(weeks[week].start+i).slice(0,1))
+  return <div id={'map'+(week+1)} className="weekly-map">
+    <label className="route-picker">地図の範囲
+      <select value={day} onChange={e=>setDay(+e.target.value)}>
+        <option value={0}>Week {week+1} の全ルート</option>
+        {weekDays.map((d,i)=><option key={i} value={weeks[week].start+i}>Day {weeks[week].start+i}　{d.title}</option>)}
+      </select>
+    </label>
+    {day ? <DayMap key={day} day={day}/> : <>
+      <Atlas key="week" locations={destinations.filter(s=>s.week===week+1)} tracks={weekRoutes.map(r=>decodeRoute(r.line))} label={'Week '+(week+1)}/>
+      <p className="road-credit">走行ラインはOSRMで取得した道路に沿った計画経路です。日を選ぶと距離・所要時間・代替案を表示します。</p>
+    </>}
+  </div>
+}
+
+export function DayMap({day}:{day:number}){
+  const options=routesForDay(day)
+  const [variant,setVariant]=useState(0)
+  const route=options[variant]
+  const restriction=restrictions[day]
+  const label='Day '+day
+  return <div className="daily-map">
+    {options.length>1&&<label className="route-picker">走行案
+      <select value={variant} onChange={e=>setVariant(+e.target.value)}>
+        {options.map((r,i)=><option key={r.id} value={i}>{r.title}</option>)}
+      </select>
+    </label>}
+    {route?<div className="route-summary">
+      <strong>{route.title}</strong>
+      <span>道路データ 約{route.km}km・{Math.floor(route.minutes/60)}時間{route.minutes%60}分</span>
+      <span>旅程の概算 {days[day-1].km}km</span>
+    </div>:<p>バイク走行予定なし。この日の候補地を表示しています。</p>}
+    <Atlas key={route?.id??day} locations={destinations.filter(s=>s.day===day)}
+      tracks={route?[decodeRoute(route.line)]:[]} label={label}/>
+    {route&&<>
+      <div className="route-actions">
+        <button onClick={()=>downloadGpx(day,route)}>GPXを保存</button>
+        {directionsLinks(route.via).map((leg,i,all)=><a key={leg.url} href={leg.url} title={leg.label}>
+          Google Maps{all.length>1?'（区間'+(i+1)+'）':''} ↗
+        </a>)}
+        {restriction&&<a href={restriction.url}>{restriction.label} ↗</a>}
+      </div>
+      <p className="road-credit">走行時間は休憩・観光・渋滞を除いた目安です。経路は当日の道路・天候・園内規制を確認して利用してください。簡略化した経路は2026年12月27日取得の<a href="https://routing.openstreetmap.de/">OSRM</a>・<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>データに基づきます。</p>
+    </>}
   </div>
 }

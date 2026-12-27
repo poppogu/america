@@ -53,3 +53,22 @@ for(const {day,spots} of coast){
       'Invalid map coordinates for Day '+day+' '+name)
   }
 }
+
+const roads=read('src/roads.json')
+assert.deepEqual(Object.keys(roads).filter(id=>!id.endsWith('-alt')).map(Number),
+  trip.days.flatMap((d,i)=>d.km>0?[i+1]:[]))
+for(const [id,r] of Object.entries(roads)){
+  assert(r.title && r.km>0 && r.minutes>0 && r.line.length && r.via.length>=2,id)
+  if(id.endsWith('-alt')) assert(roads[id.replace('-alt','')],id)
+}
+const stays=read('src/stays.json')
+assert.equal(stays.days.length,trip.days.length)
+for(const id of stays.days) assert(stays.places[id],id)
+for(const area of Object.values(stays.places)){
+  assert(area.area)
+  for(const entry of [area.food,area.stay]){
+    assert(entry.name && entry.note)
+    assert.equal(new URL(entry.url).protocol,'https:')
+  }
+}
+console.log(Object.keys(roads).length+' road tracks; meals and lodging for the full itinerary')

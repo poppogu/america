@@ -1,0 +1,346 @@
+{
+  "places": {
+    "lax": {
+      "area": "LAX・エルセグンド",
+      "food": {
+        "name": "In-N-Out Burger（Sepulveda）",
+        "note": "空港周辺で短く済ませたい日のバーガー。到着後でも帰国日の余裕があるときでも。",
+        "url": "https://locations.in-n-out.com/117"
+      },
+      "stay": {
+        "name": "Hyatt Place LAX / El Segundo",
+        "note": "空港側で到着・帰国の移動をまとめやすい。有料セルフ駐車の案内あり。",
+        "url": "https://www.hyatt.com/hyatt-place/en-US/laxze-hyatt-place-los-angeles-lax-el-segundo/parking-and-transportation"
+      }
+    },
+    "la": {
+      "area": "ロサンゼルス",
+      "food": {
+        "name": "Original Farmers Market",
+        "note": "博物館の前後に寄れる市場。何軒か見て一人で入りやすい店を選べる。",
+        "url": "https://culture.lacity.gov/venue/the-original-farmers-market"
+      },
+      "stay": {
+        "name": "Aiden Los Angeles Downtown Dragon Gate Inn",
+        "note": "ダウンタウン側に用事がある日の候補。公式に有料駐車の記載。",
+        "url": "https://www.bestwestern.com/en-us/book/hotel/05341"
+      }
+    },
+    "sb": {
+      "area": "サンタバーバラ",
+      "food": {
+        "name": "Santa Barbara Shellfish Company",
+        "note": "夕方のスターンズ・ワーフ散歩と合わせるシーフード。",
+        "url": "https://stearnswharf.org/member/santa-barbara-shellfish-company/"
+      },
+      "stay": {
+        "name": "Inn by the Harbor",
+        "note": "港周辺を徒歩で楽しむ拠点。駐車条件は宿に確認。",
+        "url": "https://santabarbaraca.com/businesses/inn-by-the-harbor/"
+      }
+    },
+    "ca": {
+      "area": "カンブリア",
+      "food": {
+        "name": "Linn’s Restaurant",
+        "note": "街で夕食。カンブリアらしいオラリーベリーのパイも候補。",
+        "url": "https://www.linnseats.com/"
+      },
+      "stay": {
+        "name": "Cambria Pines Lodge",
+        "note": "ハースト・キャッスル方面へ行きやすく、翌朝は州道1号に出やすい。敷地内駐車の案内あり。",
+        "url": "https://www.cambriapineslodge.com/contact"
+      }
+    },
+    "mo": {
+      "area": "モントレー",
+      "food": {
+        "name": "Old Fisherman’s Grotto",
+        "note": "フィッシャーマンズ・ワーフでクラムチャウダーやシーフード。水族館のある通りからは移動時間を見込む。",
+        "url": "https://www.oldfishermansgrotto.com/hours-info/"
+      },
+      "stay": {
+        "name": "Victorian Inn",
+        "note": "キャナリー・ロウと水族館を徒歩で回る拠点。駐車料金と出入りの条件を確認。",
+        "url": "https://www.victorianinn.com/"
+      }
+    },
+    "sf": {
+      "area": "サンフランシスコ",
+      "food": {
+        "name": "Hog Island Oyster Bar",
+        "note": "フェリービルディングで牡蠣や海鮮。アルカトラズの船の前後に。",
+        "url": "https://hogislandoysters.com/restaurants/ferry-building/"
+      },
+      "stay": {
+        "name": "The Wharf Inn",
+        "note": "フィッシャーマンズ・ワーフ周辺を徒歩で回れる。ゲート付き駐車場があり、予約経路による条件差を宿が案内。",
+        "url": "https://wharfinn.com/parking/"
+      }
+    },
+    "yo": {
+      "area": "エル・ポータル",
+      "food": {
+        "name": "Yosemite View Lodgeの館内ダイニング",
+        "note": "山に入る日の夕食候補。着く時間が遅いなら途中で食事を済ませるか、買い出しを先に。",
+        "url": "https://yosemiteresorts.com/yosemite-view-lodge/"
+      },
+      "stay": {
+        "name": "Yosemite View Lodge",
+        "note": "ヨセミテ西側の候補。キッチン付きの客室案内があり、2泊して谷へ往復するのに使いやすい。",
+        "url": "https://yosemiteresorts.com/yosemite-view-lodge/"
+      }
+    },
+    "lv": {
+      "area": "リー・バイニング",
+      "food": {
+        "name": "Whoa Nellie Deli",
+        "note": "タイオガロードの東側で給油と休憩をまとめられる。営業時期・時間を確認。",
+        "url": "https://www.whoanelliedeli.com/info"
+      },
+      "stay": {
+        "name": "Lake View Lodge",
+        "note": "リー・バイニングの町にある。タイオガロードが閉じる日は到着経路とチェックインの時刻を見直す。",
+        "url": "https://lakeviewlodgeyosemite.com/"
+      }
+    },
+    "ta": {
+      "area": "サウスレイクタホ",
+      "food": {
+        "name": "Base Camp Pizza Co.",
+        "note": "ヘブンリー・ビレッジでピザ。湖の西岸を回ったあとに。",
+        "url": "https://www.basecamppizzaco.com/"
+      },
+      "stay": {
+        "name": "The Coachman Hotel",
+        "note": "湖の南岸の拠点。駐車は宿が案内するリゾート料金の内訳を確認。",
+        "url": "https://www.coachmantahoe.com/resort-inclusions.htm"
+      }
+    },
+    "wi": {
+      "area": "ウィネマッカ",
+      "food": {
+        "name": "The Griddle",
+        "note": "朝食・昼食向けのダイナー。I-80に出る前のDay 13の朝にも組める。",
+        "url": "https://travelnevada.com/restaurants/the-griddle/"
+      },
+      "stay": {
+        "name": "Best Western Plus Gold Country Inn",
+        "note": "I-80の移動日に使う候補。無料駐車の案内あり。",
+        "url": "https://www.bestwestern.com/en-us/book/hotel/winnemucca/best-western-plus-gold-country-inn/29067/amenities"
+      }
+    },
+    "sl": {
+      "area": "ソルトレイクシティ",
+      "food": {
+        "name": "Red Iguana",
+        "note": "メキシコ料理。遅い到着日は休養日の食事に回し、モーレを選びたい。",
+        "url": "https://www.rediguana.com/locations/red-iguana/"
+      },
+      "stay": {
+        "name": "Crystal Inn Hotel & Suites Salt Lake City",
+        "note": "ダウンタウン側の連泊候補。宿の所在地・到着経路と二輪駐車条件を確認。",
+        "url": "https://www.crystalinnsaltlake.com/contact-and-location"
+      }
+    },
+    "el": {
+      "area": "エルコ（途中泊）",
+      "food": {
+        "name": "The Star Hotel & Bar",
+        "note": "エルコで足を止める場合のバスク料理。翌朝に移動するなら、夕食後は宿で休む。",
+        "url": "https://www.elkostarhotel.com/our-story"
+      },
+      "stay": {
+        "name": "Best Western Elko Inn",
+        "note": "Day 13の途中泊候補。到着が遅くなりそうなときは、ソルトレイクシティまで走り切る予定を翌日に分ける。",
+        "url": "https://www.bestwestern.com/en-us/book/hotel/elko/best-western-elko-inn/29083/amenities"
+      }
+    },
+    "mb": {
+      "area": "モアブ",
+      "food": {
+        "name": "Moab Diner",
+        "note": "朝食やグリーンチリのあるダイナー。アーチーズへ早く出る日は営業開始時刻を確認。",
+        "url": "https://www.moabdiner.com/menu"
+      },
+      "stay": {
+        "name": "Aarchway Inn",
+        "note": "町の北側の連泊候補。アーチーズ側へアクセスしやすい。敷地内での二輪駐車条件は宿に確認。",
+        "url": "https://www.aarchwayinn.com/amenities"
+      }
+    },
+    "ou": {
+      "area": "ユーレイ",
+      "food": {
+        "name": "Ouray Brewery",
+        "note": "町中の食事候補。バイクを宿に置き、翌日の峠越えに備えて夕食を取る。",
+        "url": "https://ouraybrewery.com/"
+      },
+      "stay": {
+        "name": "Twin Peaks Lodge & Hot Springs",
+        "note": "温泉つきの宿。街の温泉施設と宿の温泉のどちらにするか時間と入浴条件で選ぶ。",
+        "url": "https://twinpeakslodging.com/rental/"
+      }
+    },
+    "du": {
+      "area": "デュランゴ",
+      "food": {
+        "name": "Steamworks Brewing Company",
+        "note": "町歩きと合わせる夕食。シルバートンで食事を取った場合は時間をずらしやすい。",
+        "url": "https://steamworksbrewing.com/"
+      },
+      "stay": {
+        "name": "Best Western Plus Rio Grande Inn",
+        "note": "中心街でバイクを置いて徒歩で夕食へ。駐車条件は設備案内を確認。",
+        "url": "https://www.bestwestern.com/en-us/book/hotel/durango/best-western-plus-rio-grande-inn/06144/amenities"
+      }
+    },
+    "mv": {
+      "area": "モニュメントバレー",
+      "food": {
+        "name": "The View Restaurant",
+        "note": "公園側で展望と食事をまとめたいときの候補。公園とレストランの営業時間・利用条件を別に確認。",
+        "url": "https://monumentvalleyview.com/the-view-hotel/dining/"
+      },
+      "stay": {
+        "name": "Goulding’s Lodge",
+        "note": "岩山を眺められる公園近くの宿。部屋の向きと二輪で使える駐車場所を確認。",
+        "url": "https://gouldings.com/frequently-asked-questions/"
+      }
+    },
+    "pa": {
+      "area": "ページ",
+      "food": {
+        "name": "Big John’s Texas BBQ",
+        "note": "ダムや湖を見たあとの夕食。燻製肉の盛り合わせをメニューで比較。",
+        "url": "https://bigjohnstexasbbq.com/location/"
+      },
+      "stay": {
+        "name": "Lake Powell Motel",
+        "note": "ページ市内で夕食と翌朝の出発を組みやすい。客室とバイク駐車条件を宿に確認。",
+        "url": "https://lakepowellmotel.net/"
+      }
+    },
+    "br": {
+      "area": "ブライスキャニオン・シティ",
+      "food": {
+        "name": "Cowboy’s Buffet & Steak Room",
+        "note": "展望台から戻ったあと、宿と一緒に食事先を押さえやすい。",
+        "url": "https://www.rubysinn.com/restaurant-in-bryce-canyon/cowboys-buffet-steak-room/"
+      },
+      "stay": {
+        "name": "Best Western Plus Ruby’s Inn",
+        "note": "公園入口に近い候補。夜に山道を長く走らない計画にしやすい。",
+        "url": "https://www.rubysinn.com/"
+      }
+    },
+    "ve": {
+      "area": "ラスベガス",
+      "food": {
+        "name": "Black Tap Las Vegas",
+        "note": "ベネシアンでバーガー。Sphereの外観を見に出る前後に徒歩で寄りやすい。",
+        "url": "https://blacktap.com/location/vegas/"
+      },
+      "stay": {
+        "name": "Best Western Plus Casino Royale",
+        "note": "ストリップ中心部。宿の案内に無料駐車あり。車庫への入口と二輪の扱いを確認。",
+        "url": "https://www.casinoroyalehotel.com/accommodations/services/"
+      }
+    },
+    "ki": {
+      "area": "キングマン",
+      "food": {
+        "name": "Mr. D’z Route 66 Diner",
+        "note": "ルート66の看板と内装を見ながらダイナーの食事。到着が遅い日は翌朝の候補に。",
+        "url": "https://www.explorekingman.com/dining-Mr-Dz-Route-66-Diner/"
+      },
+      "stay": {
+        "name": "El Trovatore Motel",
+        "note": "旧道屈指のモーテルの雰囲気を味わう候補。空室、客室位置、駐車のしやすさを予約前に確認。",
+        "url": "https://eltrovatoremotel.com/"
+      }
+    },
+    "ne": {
+      "area": "ニードルズ",
+      "food": {
+        "name": "Wagon Wheel Restaurant",
+        "note": "旧街道沿いの食事候補。夕食の営業と翌朝に持ち出せる食料は当日確認。",
+        "url": "https://www.riderstops.com/stops/wagon-wheel-restaurant-needles/"
+      },
+      "stay": {
+        "name": "Best Western Colorado River Inn",
+        "note": "翌日の砂漠区間に向けた一泊。公式に無料駐車の案内あり。",
+        "url": "https://www.bestwestern.com/en-us/book/hotel/needles/best-western-colorado-river-inn/05522/amenities"
+      }
+    },
+    "ps": {
+      "area": "パームスプリングス",
+      "food": {
+        "name": "Sherman’s Deli & Bakery",
+        "note": "サンドイッチやスープ。到着日の夕食か予備日の昼に。",
+        "url": "https://shermansdeli.com/contact-us/"
+      },
+      "stay": {
+        "name": "The Inn at Palm Springs",
+        "note": "予備日を含めた連泊候補。敷地内無料駐車の案内は1室1台分。",
+        "url": "https://www.innatpalmsprings.com/faq.html"
+      }
+    }
+  },
+  "days": [
+    "lax",
+    "lax",
+    "sb",
+    "ca",
+    "mo",
+    "sf",
+    "sf",
+    "yo",
+    "yo",
+    "lv",
+    "ta",
+    "wi",
+    "sl",
+    "sl",
+    "mb",
+    "mb",
+    "ou",
+    "du",
+    "mv",
+    "pa",
+    "br",
+    "ve",
+    "ve",
+    "ki",
+    "ne",
+    "ps",
+    "ps",
+    "lax",
+    "la",
+    "lax"
+  ],
+  "notes": {
+    "1": "到着便が遅い場合は空港側で食事と宿をまとめる。",
+    "2": "試走後は空港・レンタル店舗側に連泊する案。博物館へ行く場合は食事と移動時間を別に確保する。",
+    "3": "チェックイン後に歩いて桟橋へ。夕食後のバイク移動を省ける。",
+    "5": "州道1号で時間が押したら水族館を翌朝に回して、ワーフで夕食。",
+    "6": "まずバイクを宿の駐車場に入れ、海沿いの食事は徒歩か公共交通で。",
+    "7": "アルカトラズから戻る便の前後にフェリービルディングへ。宿は連泊候補。",
+    "9": "谷内往復の前に買い出しを済ませ、日が暮れる前に同じ宿へ戻る。",
+    "10": "峠の出口で給油と食事をまとめる。閉鎖日はそのままリー・バイニングまで走れるかを見直す。",
+    "12": "ダイナーは朝食・昼食向け。到着が夕方なら別に夕食を確保。",
+    "13": "エルコで時刻・疲労・風を確認。余裕がなければ途中泊に切り替える。",
+    "14": "連泊で体を休める日。食事は博物館の閉館時間とぶつからないよう調整。",
+    "16": "朝の入園を優先するなら、前夜に水と昼食を買っておく。",
+    "18": "峠のあとは舗装幹線でデュランゴへ。車両を置いてから夕食。",
+    "19": "展望地の夕景が優先。宿と食事先を分ける場合は日没前の移動時間も確保。",
+    "21": "夕景のあと移動を短くするため、公園入口付近を宿泊候補に。",
+    "22": "到着時刻を優先。夕食とSphereは翌日の休養日に回せる。",
+    "23": "バイクを置いたまま徒歩で食事とSphereへ。",
+    "26": "砂漠を走る前に、ニードルズで水・食料・燃料を確保。",
+    "27": "運休や走行遅延があれば宿と街歩き中心の予備日に。",
+    "28": "サンタモニカは返却時刻が確保できる場合に。返却後は空港側の宿も候補。",
+    "29": "最終夜を市内で過ごす候補。翌日の便が早ければDay 28の空港側に連泊。",
+    "30": "食事は保安検査前の時間に余裕がある場合だけ。宿泊は機内。"
+  }
+}
