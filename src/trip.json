@@ -1,0 +1,907 @@
+{
+  "weeks": [
+    {
+      "name": "太平洋岸を走る",
+      "intro": "海岸線と港町。右側通行と大型車に慣れる1週間。",
+      "start": 1
+    },
+    {
+      "name": "森林・湖・大平原",
+      "intro": "ヨセミテから湖畔へ。山を越え、ネバダを横断してユタへ。",
+      "start": 8
+    },
+    {
+      "name": "ロッキー山脈と赤い荒野",
+      "intro": "赤い渓谷から高山の名道、再び西部劇の世界へ。",
+      "start": 15
+    },
+    {
+      "name": "ルート66と砂漠",
+      "intro": "ルート66の歴史とリゾート。余裕を持ってロサンゼルスへ帰る。",
+      "start": 22
+    }
+  ],
+  "days": [
+    {
+      "city": "ロサンゼルス",
+      "title": "日本からロサンゼルスへ",
+      "kind": "移動",
+      "km": 0,
+      "description": "入国・ホテルチェックイン。時差ボケを解消する。",
+      "note": "到着日はバイクに乗らない。",
+      "spots": [
+        "LAX"
+      ],
+      "destination": "Los Angeles CA"
+    },
+    {
+      "city": "ロサンゼルス",
+      "title": "ハーレーを受け取る",
+      "kind": "準備",
+      "km": 30,
+      "description": "EagleRiderで手続き、補償・車体の状態を確認。近場で右側通行・取り回し・積載練習。",
+      "note": "傷の写真、返却時刻、ロードサービス番号、固定ベルトを確認。",
+      "spots": [
+        "EagleRider Los Angeles"
+      ],
+      "destination": "Los Angeles CA"
+    },
+    {
+      "city": "サンタバーバラ",
+      "title": "太平洋岸へ出発",
+      "kind": "走行",
+      "km": 160,
+      "description": "マリブ方面から海岸沿いへ。サンタバーバラの港・ビーチ・街並み。",
+      "note": "初日は無理に距離を伸ばさない。",
+      "spots": [
+        "Malibu Pier"
+      ],
+      "destination": "Santa Barbara CA"
+    },
+    {
+      "city": "カンブリア",
+      "title": "海とダイナーの町",
+      "kind": "走行",
+      "km": 220,
+      "description": "PCH・海岸沿いの町、モロベイ、ハーストキャッスル。",
+      "note": "ハーストキャッスルは時間指定ツアーを確認。",
+      "spots": [
+        "Morro Bay",
+        "Hearst Castle"
+      ],
+      "destination": "Cambria CA"
+    },
+    {
+      "city": "モントレー",
+      "title": "ビッグサーを走る",
+      "kind": "走行",
+      "km": 160,
+      "description": "州道1号線、ビクスビーブリッジ、モントレーベイ水族館。",
+      "note": "通行止めがあればUS-101へ迂回、水族館は時間次第。",
+      "spots": [
+        "Bixby Creek Bridge",
+        "Monterey Bay Aquarium"
+      ],
+      "destination": "Monterey CA"
+    },
+    {
+      "city": "サンフランシスコ",
+      "title": "港町サンフランシスコへ",
+      "kind": "走行",
+      "km": 200,
+      "description": "海岸線を北上。ゴールデンゲートブリッジ・港の景色。",
+      "note": "都市では防犯性の高い駐車場のある宿。",
+      "spots": [
+        "Golden Gate Bridge"
+      ],
+      "destination": "San Francisco CA"
+    },
+    {
+      "city": "サンフランシスコ",
+      "title": "都市休養日 ①",
+      "kind": "休養",
+      "km": 0,
+      "description": "アルカトラズ島、ケーブルカー、フェリービルディング、シーフード。洗濯・装備点検。",
+      "note": "船は事前予約推奨。終日バイクを置く。",
+      "spots": [
+        "Alcatraz Island",
+        "Ferry Building"
+      ],
+      "destination": "San Francisco CA"
+    },
+    {
+      "city": "ヨセミテ周辺",
+      "title": "海岸から山岳へ",
+      "kind": "走行",
+      "km": 320,
+      "description": "シエラネバダ山脈へ。時間があればトンネルビューで夕景。",
+      "note": "公園の入場・宿泊条件を事前確認。",
+      "spots": [
+        "Tunnel View"
+      ],
+      "destination": "Yosemite National Park"
+    },
+    {
+      "city": "ヨセミテ周辺",
+      "title": "ヨセミテ国立公園を満喫",
+      "kind": "観光",
+      "km": 80,
+      "description": "エル・キャピタン、ヨセミテ渓谷、グレーシャーポイント。セコイアの森は余裕があれば。",
+      "note": "連泊で荷物を宿に置く。",
+      "spots": [
+        "El Capitan Yosemite",
+        "Glacier Point"
+      ],
+      "destination": "Yosemite National Park"
+    },
+    {
+      "city": "リー・バイニング",
+      "title": "タイオガロード",
+      "kind": "走行",
+      "km": 150,
+      "description": "テナヤ湖、標高約3,000mのタイオガ峠、モノ湖。",
+      "note": "峠の閉鎖・降雪・路面凍結を確認。",
+      "spots": [
+        "Tenaya Lake",
+        "Mono Lake"
+      ],
+      "destination": "Lee Vining CA"
+    },
+    {
+      "city": "サウスレイクタホ",
+      "title": "湖畔のワインディング",
+      "kind": "走行",
+      "km": 230,
+      "description": "US-395、タホ湖、エメラルドベイ。湖畔のリゾートで一息。",
+      "note": "防寒インナーをすぐ出せる位置に。",
+      "spots": [
+        "Emerald Bay Lake Tahoe"
+      ],
+      "destination": "South Lake Tahoe CA"
+    },
+    {
+      "city": "ウィネマッカ",
+      "title": "ネバダの広大な平原",
+      "kind": "走行",
+      "km": 350,
+      "description": "リノ経由でI-80を東へ。乾燥した平原や遠くの山並み。",
+      "note": "給油可能な街と休憩地点を先に確認。",
+      "spots": [
+        "Reno NV"
+      ],
+      "destination": "Winnemucca NV"
+    },
+    {
+      "city": "ソルトレイクシティ",
+      "title": "ボンネビル塩原へ",
+      "kind": "長距離",
+      "km": 570,
+      "description": "エルコ・ウェンドーバー経由。塩原見学後、ソルトレイクシティへ。",
+      "note": "最長区間。疲労・強風ならエルコなどで延泊し翌日程を調整。塩原に乗り入れない。",
+      "spots": [
+        "Elko NV",
+        "Wendover UT",
+        "Bonneville Salt Flats"
+      ],
+      "destination": "Salt Lake City UT"
+    },
+    {
+      "city": "ソルトレイクシティ",
+      "title": "都市休養日 ②",
+      "kind": "休養",
+      "km": 0,
+      "description": "ユタ州自然史博物館、州議事堂、テンプルスクエア。洗濯・買い出し。",
+      "note": "翌週に備え、無理に観光を詰め込まない。",
+      "spots": [
+        "Natural History Museum of Utah"
+      ],
+      "destination": "Salt Lake City UT"
+    },
+    {
+      "city": "モアブ",
+      "title": "赤い岩の渓谷へ",
+      "kind": "走行",
+      "km": 410,
+      "description": "州道128号線を経由してコロラド川沿いのワインディング。",
+      "note": "距離が長いので早めに出発。",
+      "spots": [
+        "Utah State Route 128 Moab"
+      ],
+      "destination": "Moab UT"
+    },
+    {
+      "city": "モアブ",
+      "title": "アーチーズ国立公園",
+      "kind": "観光",
+      "km": 100,
+      "description": "デリケートアーチ、ダブルアーチ、バランスロック。軽いトレッキング。",
+      "note": "入場予約・暑さを確認。キャニオンランズは余裕があれば。",
+      "spots": [
+        "Delicate Arch",
+        "Double Arch Utah"
+      ],
+      "destination": "Moab UT"
+    },
+    {
+      "city": "ユーレイ",
+      "title": "ロッキー山脈へ",
+      "kind": "走行",
+      "km": 260,
+      "description": "高原の町・山道を楽しみ、ユーレイの温泉で疲労回復。",
+      "note": "山岳道路の天候を確認。",
+      "spots": [
+        "Ouray Hot Springs"
+      ],
+      "destination": "Ouray CO"
+    },
+    {
+      "city": "デュランゴ",
+      "title": "ミリオンダラーハイウェイ",
+      "kind": "走行",
+      "km": 115,
+      "description": "US-550・レッドマウンテン峠・シルバートンの鉱山町。",
+      "note": "断崖・急カーブ・ガードレールなし区間。悪天候は迂回。",
+      "spots": [
+        "Red Mountain Pass Colorado",
+        "Silverton CO"
+      ],
+      "destination": "Durango CO"
+    },
+    {
+      "city": "モニュメントバレー周辺",
+      "title": "西部劇の大地へ",
+      "kind": "走行",
+      "km": 330,
+      "description": "メサヴェルデは時間があれば立ち寄り、US-163とフォレストガンプポイント。夕景を望む宿。",
+      "note": "メサヴェルデの本格ツアーは別日が必要。未舗装のバレーロードは避ける。",
+      "spots": [
+        "Mesa Verde National Park",
+        "Forrest Gump Point"
+      ],
+      "destination": "Monument Valley"
+    },
+    {
+      "city": "ページ",
+      "title": "パウエル湖へ",
+      "kind": "走行",
+      "km": 200,
+      "description": "グレンキャニオンダム、湖畔の景色。前回未経験ならボートツアー。",
+      "note": "アンテロープ・ホースシューベンドは再訪任意。",
+      "spots": [
+        "Glen Canyon Dam",
+        "Lake Powell"
+      ],
+      "destination": "Page AZ"
+    },
+    {
+      "city": "ブライスキャニオン周辺",
+      "title": "奇岩の高原へ",
+      "kind": "走行",
+      "km": 250,
+      "description": "カナブ経由。サンセットポイントとフードゥー群、レッドキャニオンの道。",
+      "note": "標高が高く朝晩は冷える。",
+      "spots": [
+        "Kanab UT",
+        "Sunset Point Bryce Canyon"
+      ],
+      "destination": "Bryce Canyon National Park"
+    },
+    {
+      "city": "ラスベガス",
+      "title": "ザイオンからネオンの街へ",
+      "kind": "走行",
+      "km": 420,
+      "description": "ザイオン・マウントカーメル・ハイウェイを経由。日没前にラスベガス到着。",
+      "note": "本格散策は時間に余裕がある場合のみ。",
+      "spots": [
+        "Zion Mount Carmel Highway"
+      ],
+      "destination": "Las Vegas NV"
+    },
+    {
+      "city": "ラスベガス",
+      "title": "都市休養日 ③",
+      "kind": "休養",
+      "km": 0,
+      "description": "ホテルで休養。Sphere、ショー、ステーキ、カジノなど。",
+      "note": "終日バイクに乗らず、洗濯・点検をする。",
+      "spots": [
+        "Sphere Las Vegas"
+      ],
+      "destination": "Las Vegas NV"
+    },
+    {
+      "city": "キングマン",
+      "title": "フーバーダムとルート66",
+      "kind": "走行",
+      "km": 190,
+      "description": "フーバーダムとルート66博物館、レトロなダイナー・モーテル。",
+      "note": "暑さとダム周辺の交通規制に注意。",
+      "spots": [
+        "Hoover Dam",
+        "Arizona Route 66 Museum"
+      ],
+      "destination": "Kingman AZ"
+    },
+    {
+      "city": "ニードルズ",
+      "title": "オートマンと旧道",
+      "kind": "走行",
+      "km": 120,
+      "description": "シットグリーブス峠、旧ルート66、オートマンの西部劇風の町並み。",
+      "note": "狭いカーブと路上の動物に注意。",
+      "spots": [
+        "Sitgreaves Pass",
+        "Oatman AZ"
+      ],
+      "destination": "Needles CA"
+    },
+    {
+      "city": "パームスプリングス",
+      "title": "ジョシュアツリー国立公園",
+      "kind": "走行",
+      "km": 375,
+      "description": "モハーヴェ砂漠、スカルロック、ジョシュアツリーの舗装道路。",
+      "note": "猛暑時は朝に走り、観光を短縮・経路変更。",
+      "spots": [
+        "Skull Rock Joshua Tree"
+      ],
+      "destination": "Palm Springs CA"
+    },
+    {
+      "city": "パームスプリングス",
+      "title": "砂漠リゾートで一息",
+      "kind": "予備",
+      "km": 20,
+      "description": "ホテルのプール、ロープウェイ、リゾートの街歩き。",
+      "note": "天候・遅延吸収のための可動日。",
+      "spots": [
+        "Palm Springs Aerial Tramway"
+      ],
+      "destination": "Palm Springs CA"
+    },
+    {
+      "city": "ロサンゼルス",
+      "title": "太平洋へ帰還",
+      "kind": "走行",
+      "km": 200,
+      "description": "サンタモニカのルート66終点の看板。ハーレー返却。",
+      "note": "店舗の返却時刻優先。観光は翌日に回せる。",
+      "spots": [
+        "Santa Monica Pier"
+      ],
+      "destination": "Los Angeles CA"
+    },
+    {
+      "city": "ロサンゼルス",
+      "title": "都市休養日 ④",
+      "kind": "休養",
+      "km": 0,
+      "description": "ピーターセン自動車博物館、グリフィス天文台。またはユニバーサル・スタジオ。",
+      "note": "帰国前の予備日。バイクは返却済み。",
+      "spots": [
+        "Petersen Automotive Museum",
+        "Griffith Observatory"
+      ],
+      "destination": "Los Angeles CA"
+    },
+    {
+      "city": "機内（日本へ）",
+      "title": "日本へ帰国",
+      "kind": "移動",
+      "km": 0,
+      "description": "ホテルをチェックアウトしてLAXへ。東京行き直行便。",
+      "note": "日本到着は翌日以降。",
+      "spots": [
+        "LAX"
+      ],
+      "destination": "LAX"
+    }
+  ],
+  "photos": [
+    {
+      "id": 0,
+      "alt": "モニュメントバレーへ続くアメリカの国道163号線",
+      "url": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_was_here_(39758233093).jpg",
+      "credit": "Photo: Mike McBey / CC BY 2.0"
+    },
+    {
+      "id": 2,
+      "alt": "サンフランシスコ｜ゴールデンゲートブリッジ",
+      "url": "https://commons.wikimedia.org/wiki/File:Golden_gate_bridge_in_San_Francisco.jpg",
+      "credit": "Jon Sullivan / Wikimedia Commons"
+    },
+    {
+      "id": 3,
+      "alt": "ヨセミテ｜トンネルビュー",
+      "url": "https://commons.wikimedia.org/wiki/File:Yosemite_Valley_Tunnel_View.jpg",
+      "credit": "Johan Viirok / Wikimedia Commons"
+    },
+    {
+      "id": 4,
+      "alt": "レイクタホ｜エメラルドベイ",
+      "url": "https://commons.wikimedia.org/wiki/File:Fannette_Island,_Emerald_Bay,_South_Lake_Tahoe.jpg",
+      "credit": "SamRushing / Wikimedia Commons"
+    },
+    {
+      "id": 7,
+      "alt": "アーチーズ｜デリケートアーチ",
+      "url": "https://unsplash.com/photos/brown-rock-formation-under-blue-sky-during-daytime-dr8rfmGCmPM",
+      "credit": "Ben Stiefel / Unsplash"
+    },
+    {
+      "id": 8,
+      "alt": "モニュメントバレー｜US-163",
+      "url": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_was_here_(39758233093).jpg",
+      "credit": "Mike McBey / Wikimedia Commons"
+    },
+    {
+      "id": 9,
+      "alt": "ブライスキャニオン｜フードゥー",
+      "url": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_Hoodoos_Amphitheater_2.jpg",
+      "credit": "Jonathan Zander / Wikimedia Commons"
+    },
+    {
+      "id": 12,
+      "alt": "ジョシュアツリー国立公園",
+      "url": "https://www.nps.gov/jotr/",
+      "credit": "U.S. National Park Service"
+    }
+  ],
+  "budget": [
+    {
+      "label": "ハーレー・車両補償・諸費用",
+      "amount": 119
+    },
+    {
+      "label": "モーテル・ホテル（29泊）",
+      "amount": 57
+    },
+    {
+      "label": "往復航空券・空港移動",
+      "amount": 20
+    },
+    {
+      "label": "食費・飲料",
+      "amount": 27
+    },
+    {
+      "label": "ガソリン",
+      "amount": 7
+    },
+    {
+      "label": "観光・通信・保険など",
+      "amount": 13
+    },
+    {
+      "label": "予備費",
+      "amount": 20
+    }
+  ],
+  "tasks": [
+    "休暇の調整",
+    "大型二輪MTの取得",
+    "故障時の英会話練習",
+    "国立公園年間パスの有効期限確認",
+    "TANAXバッグの準備",
+    "航空券の予約",
+    "ハーレーの予約・補償見積もり",
+    "国内レンタルで練習",
+    "観光地と宿の予約",
+    "荷物満載で2泊3日の試走",
+    "国際運転免許証の取得",
+    "ESTA・パスポートの確認",
+    "海外旅行保険の適用範囲確認",
+    "オフライン地図・通信・緊急連絡先の準備",
+    "各州の道路規制・天気・予約制度の確認"
+  ],
+  "gear": [
+    [
+      "荷物：",
+      "TANAXバッグ＋純正サイドバッグ＋小型リュック。重いものを低い位置、雨具を取り出しやすく。"
+    ],
+    [
+      "装備：",
+      "フルフェイス、プロテクター、防水ブーツ、上下雨具、防寒インナー、夏用・防寒グローブ。"
+    ],
+    [
+      "書類：",
+      "国際運転免許証・国内免許証・パスポート・ESTA・保険証券・年間パス。"
+    ],
+    [
+      "走り方：",
+      "日没前に宿へ、早めに給油・休憩、猛暑・雷雨・凍結・強風なら走行中止。"
+    ],
+    [
+      "防犯：",
+      "駐車場のある口コミの良い宿を選び、貴重品は毎晩部屋へ。都市観光は公共交通。"
+    ],
+    [
+      "英語：",
+      "チェックイン、給油、故障・ロードサービス、病院、保険確認を優先。雑談までできれば理想。"
+    ]
+  ],
+  "points": [
+    [
+      -118.244,
+      34.052,
+      "LA",
+      -13,
+      14
+    ],
+    [
+      -119.698,
+      34.421,
+      "Santa Barbara",
+      -15,
+      -12
+    ],
+    [
+      -121.081,
+      35.565,
+      "Cambria",
+      -12,
+      10
+    ],
+    [
+      -121.808,
+      36.27,
+      "Big Sur",
+      -12,
+      0
+    ],
+    [
+      -121.895,
+      36.6,
+      "Monterey",
+      -12,
+      -10
+    ],
+    [
+      -122.419,
+      37.775,
+      "San Francisco",
+      -12,
+      -10
+    ],
+    [
+      -119.595,
+      37.745,
+      "Yosemite",
+      -13,
+      18
+    ],
+    [
+      -119.119,
+      37.958,
+      "Lee Vining",
+      12,
+      13
+    ],
+    [
+      -119.977,
+      38.94,
+      "Lake Tahoe",
+      -13,
+      -13
+    ],
+    [
+      -119.813,
+      39.529,
+      "Reno",
+      12,
+      -9
+    ],
+    [
+      -117.736,
+      40.973,
+      "Winnemucca",
+      0,
+      -12
+    ],
+    [
+      -115.763,
+      40.833,
+      "Elko",
+      0,
+      19
+    ],
+    [
+      -113.884,
+      40.762,
+      "Bonneville",
+      0,
+      -12
+    ],
+    [
+      -111.89,
+      40.76,
+      "Salt Lake City",
+      0,
+      18
+    ],
+    [
+      -109.55,
+      38.573,
+      "Moab",
+      -15,
+      -10
+    ],
+    [
+      -109.593,
+      38.733,
+      "Arches",
+      12,
+      -13
+    ],
+    [
+      -107.671,
+      38.023,
+      "Ouray",
+      12,
+      -11
+    ],
+    [
+      -107.664,
+      37.811,
+      "Silverton",
+      12,
+      3
+    ],
+    [
+      -107.88,
+      37.275,
+      "Durango",
+      12,
+      14
+    ],
+    [
+      -110.099,
+      36.99,
+      "Monument Valley",
+      0,
+      -10
+    ],
+    [
+      -111.455,
+      36.915,
+      "Page",
+      0,
+      17
+    ],
+    [
+      -112.167,
+      37.63,
+      "Bryce Canyon",
+      0,
+      -11
+    ],
+    [
+      -113.0,
+      37.25,
+      "Zion",
+      -12,
+      14
+    ],
+    [
+      -115.14,
+      36.17,
+      "Las Vegas",
+      -12,
+      -11
+    ],
+    [
+      -114.737,
+      36.016,
+      "Hoover Dam",
+      12,
+      14
+    ],
+    [
+      -114.053,
+      35.189,
+      "Kingman",
+      12,
+      -10
+    ],
+    [
+      -114.384,
+      35.026,
+      "Oatman",
+      12,
+      15
+    ],
+    [
+      -114.614,
+      34.849,
+      "Needles",
+      0,
+      29
+    ],
+    [
+      -116.06,
+      33.88,
+      "Joshua Tree",
+      12,
+      -12
+    ],
+    [
+      -116.545,
+      33.83,
+      "Palm Springs",
+      0,
+      23
+    ],
+    [
+      -118.244,
+      34.052,
+      "LA",
+      -13,
+      14
+    ]
+  ],
+  "boundaries": [
+    [
+      [
+        -124.45,
+        42
+      ],
+      [
+        -120,
+        42
+      ],
+      [
+        -120,
+        39
+      ],
+      [
+        -114.63,
+        35
+      ],
+      [
+        -114.72,
+        32.72
+      ],
+      [
+        -117.12,
+        32.54
+      ],
+      [
+        -118.5,
+        33.75
+      ],
+      [
+        -120.5,
+        34.45
+      ],
+      [
+        -121.95,
+        36.3
+      ],
+      [
+        -122.5,
+        37.8
+      ],
+      [
+        -123,
+        38.5
+      ],
+      [
+        -124.0,
+        40.0
+      ],
+      [
+        -124.4,
+        42
+      ]
+    ],
+    [
+      [
+        -120,
+        42
+      ],
+      [
+        -114.05,
+        42
+      ],
+      [
+        -114.05,
+        37
+      ],
+      [
+        -114.63,
+        35
+      ],
+      [
+        -120,
+        39
+      ],
+      [
+        -120,
+        42
+      ]
+    ],
+    [
+      [
+        -114.05,
+        42
+      ],
+      [
+        -111.05,
+        42
+      ],
+      [
+        -111.05,
+        41
+      ],
+      [
+        -109.05,
+        41
+      ],
+      [
+        -109.05,
+        37
+      ],
+      [
+        -114.05,
+        37
+      ],
+      [
+        -114.05,
+        42
+      ]
+    ],
+    [
+      [
+        -109.05,
+        41
+      ],
+      [
+        -102.05,
+        41
+      ],
+      [
+        -102.05,
+        37
+      ],
+      [
+        -109.05,
+        37
+      ],
+      [
+        -109.05,
+        41
+      ]
+    ],
+    [
+      [
+        -114.05,
+        37
+      ],
+      [
+        -109.05,
+        37
+      ],
+      [
+        -109.05,
+        31.33
+      ],
+      [
+        -111.08,
+        31.33
+      ],
+      [
+        -114.72,
+        32.72
+      ],
+      [
+        -114.63,
+        35
+      ],
+      [
+        -114.05,
+        37
+      ]
+    ]
+  ]
+}

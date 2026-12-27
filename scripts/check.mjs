@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict'
+import {readdirSync,readFileSync,existsSync} from 'node:fs'
+const read = file => JSON.parse(readFileSync(file,'utf8'))
+const trip = read('src/trip.json')
+assert.equal(trip.weeks[0].start,1)
+trip.weeks.forEach(({start},i)=>{
+  assert(Number.isInteger(start) && start <= trip.days.length && start > (trip.weeks[i-1]?.start??0))
+})
+for(const d of trip.days){
+  assert(d.title && d.city && d.destination && Array.isArray(d.spots))
+  assert(Number.isFinite(d.km) && d.km>=0)
+}
+for(const p of trip.photos) assert(existsSync('public/photo'+p.id+'.jpg'))
+const files = readdirSync('src/notes').filter(f=>f.endsWith('.json'))
+for(const file of files){
+  assert(/^[a-z0-9-]+\.json$/.test(file),file)
+  const n = read('src/notes/'+file)
+  assert(n.title.trim() && /^\d{4}-\d{2}-\d{2}$/.test(n.date),file)
+  assert(n.paragraphs.length && n.paragraphs.every(p=>p.trim()),file)
+  assert(n.days.every(i=>Number.isInteger(i)&&trip.days[i-1]),file)
+  assert(n.sources.every(s=>s.label && (/^https?:\/\//.test(s.url)||trip.weeks.some((_,i)=>s.url==='#w'+i))),file)
+}
+console.log(trip.days.length+' days, '+trip.days.reduce((sum,d)=>sum+d.km,0)+' km, '+files.length+' notes')

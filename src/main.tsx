@@ -1,0 +1,107 @@
+import {useState,useEffect} from 'react'
+import {createRoot} from 'react-dom/client'
+import {Notes,NotePage} from './notes'
+import {days,weeks,gear,tasks,photos,budget,points,boundaries} from './trip.json'
+import './style.css'
+
+const pad = (n:number)=>String(n).padStart(2,'0')
+const distance = (list:typeof days)=>list.reduce((sum,d)=>sum+d.km,0).toLocaleString('en-US')+' km'
+function useStored(key:string,initial:string){
+  const [value,set]=useState(()=>{try{return localStorage.getItem(key)??initial}catch{return initial}})
+  return [value,(v:string)=>{set(v);try{localStorage.setItem(key,v)}catch{/* session only */}}] as const
+}
+
+function RouteMap(){
+  const [week,set]=useState(0)
+  const edges=[0,5,13,21,30]
+  const xy=([x,y]:(number|string)[])=>[60+(+x+124.7)*45,46+(42.8- +y)*48]
+  return <article><b>ROUTE OVERVIEW</b><h2>西部5州を一周する</h2>
+    {[0,1,2,3,4].map(i=><button key={i} aria-pressed={i===week} onClick={()=>set(i)}>{i?'Week '+i:'全体'}</button>)}
+    <svg viewBox="0 0 1000 570" role="img" aria-label="ロサンゼルス発着の周遊ルート概略図">
+      {boundaries.map((b,i)=><polygon key={i} points={b.map(xy).join(' ')} fill="#f6e6c9" stroke="#baa88a"/>)}
+      {weeks.map((_,i)=><polyline key={i} points={points.slice(edges[i],edges[i+1]+1).map(xy).join(' ')}
+        fill="none" stroke={['#167791','#34724d','#bd4d1a','#73518a'][i]} strokeWidth="5" opacity={!week||week===i+1?1:.15}/>)}
+      {points.slice(0,-1).map((p,i)=>{
+        const [x,y]=xy(p)
+        if(week && (i<edges[week-1]||i>edges[week])) return null
+        return <g key={i}><circle cx={x} cy={y} r="5"/>
+          {(week||[0,5,6,8,10,13,14,16,19,23,28].includes(i))&&
+          <text x={x+ +p[3]} y={y+ +p[4]} textAnchor={+p[3]<0?'end':'start'}>{p[2]}</text>}</g>
+      })}
+    </svg>線は経由地を結ぶ概略。実際の道路とは異なります。
+  </article>
+}
+
+function Week({index,date}:{index:number,date:string}){
+  const w=weeks[index]
+  const list=days.slice(w.start-1,(weeks[index+1]?.start??days.length+1)-1)
+  return <article id={'w'+index}>
+    <section><div><b>WEEK {pad(index+1)}</b><h2>{w.name}</h2></div><strong>{distance(list)}</strong></section>
+    <p>{w.intro}</p>
+    <div className="gallery">{photos.filter(p=>[[2],[3,4],[7,8,9],[12]][index].includes(p.id)).map(p=>
+      <figure key={p.id}><img loading="lazy" src={'./photo'+p.id+'.jpg'} alt={p.alt}/>
+        <figcaption>{p.alt}<br/><a href={p.url}>{p.credit}</a>
+        {[3,4,9].includes(p.id)&&<a href="https://creativecommons.org/licenses/by-sa/3.0/"> · CC BY-SA 3.0</a>}
+        {p.id===8&&<a href="https://creativecommons.org/licenses/by/2.0/"> · CC BY 2.0</a>}</figcaption>
+      </figure>)}</div>
+    {list.map((d,i)=>{
+      const n=w.start+i
+      const when=new Date(date+'T12:00:00')
+      when.setDate(when.getDate()+n-1)
+      return <a className="row" key={n} href={'#day'+n}>
+        <b>DAY {pad(n)}<br/>{date&&when.toLocaleDateString('ja-JP',{month:'numeric',day:'numeric'})}</b>
+        <strong>{d.title}</strong><span>{d.city}</span><em>{d.km?d.km+' km':d.kind}</em><i>→</i>
+      </a>
+    })}
+  </article>
+}
+
+function Day({n}:{n:number}){
+  const d=days[n-1]
+  return <article><b>DAY {pad(n)} / {d.kind}　{d.km} km</b>
+    <h2>{d.title}</h2>{days[n-2]?.city??'日本'} → {d.city}
+    <p>{d.description}</p><aside>{d.note}</aside>
+    <h3>立ち寄り候補と到着地</h3>
+    {[...new Set([...d.spots,d.destination])].map(q=><div key={q}><a className="map" href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}>{q} ↗</a></div>)}
+    <Notes day={n}/>
+    <footer>{n>1&&<a href={'#day'+(n-1)}>← Day {n-1}</a>}
+      <a href={'#w'+weeks.filter(w=>w.start<=n).map((_,i)=>i).pop()}>週の一覧</a>
+      {n<days.length&&<a href={'#day'+(n+1)}>Day {n+1} →</a>}</footer>
+  </article>
+}
+
+function Task({i}:{i:number}){
+  const [v,set]=useStored('west-loop:task'+i,'false')
+  return <label><input type="checkbox" checked={v==='true'} onChange={e=>set(String(e.target.checked))}/> {tasks[i]}</label>
+}
+function Home(){
+  const [date,setDate]=useStored('west-loop:date','')
+  return <><header><div><small>LOS ANGELES　/　ROUND TRIP</small><h1>THE WEST<br/>LOOP.</h1>
+    <p>ハーレーで巡る、アメリカ西部{days.length}日間。</p><small>{distance(days)}　 /　 CA · NV · UT · CO · AZ</small>
+    <br/><a href={photos[0].url}>{photos[0].credit}</a></div></header>
+    <main><RouteMap/><label>出発日（仮） <input type="date" value={date} onChange={e=>setDate(e.target.value)}/></label>
+      {weeks.map((w,i)=><Week key={w.start} index={i} date={date}/>)}
+      <Notes/>
+      <article id="prep"><h2>旅の準備</h2>
+      <details><summary>概算予算　{budget.reduce((a,b)=>a+b.amount,0)}万円（1ドル155円想定）</summary>
+        {budget.map(b=><section key={b.label}>{b.label}<strong>{b.amount}万円</strong></section>)}</details>
+      <details open><summary>出発前チェック（端末内に保存）</summary>{tasks.map((t,i)=><Task key={t} i={i}/>)}</details>
+      {gear.map(([k,v])=><p key={k}><strong>{k}</strong>{v}</p>)}</article><footer><a href="#top">↑ TOP</a></footer>
+    </main></>
+}
+
+function App(){
+  const [hash,set]=useState(location.hash.slice(1))
+  useEffect(()=>{
+    const change=()=>set(location.hash.slice(1))
+    window.addEventListener('hashchange',change)
+    return ()=>window.removeEventListener('hashchange',change)
+  },[])
+  useEffect(()=>{(document.getElementById(hash)??document.body).scrollIntoView()},[hash])
+  const n=Number(hash.match(/^day(\d+)$/)?.[1])
+  return <><nav id="top"><a href="#top">◆ THE WEST LOOP</a>
+    {weeks.map((_,i)=><a key={i} href={'#w'+i}>Week {i+1}</a>)}
+    <a href="#notes">調査メモ</a><a href="#prep">準備</a></nav>
+    {days[n-1]?<main><Day n={n}/></main>:hash.startsWith('note-')?<main><NotePage id={hash.slice(5)}/></main>:<Home/>}</>
+}
+createRoot(document.getElementById('root')!).render(<App/>)
