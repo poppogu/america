@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "topic": "土木",
+  "title": "ゴールデンゲートブリッジは、なぜあの色なのか",
+  "summary": "インターナショナルオレンジと、道路を支えるケーブルを南岸から見る。",
+  "spots": [
+    "east",
+    "bixby"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "工場を出た橋の鋼材には赤みのある下塗りが施されていた。建築家アーヴィング・モローは色を検討し、周囲の丘になじみながら海や空に映えるインターナショナルオレンジを提案した。",
+    "バッテリー・イースト・ビスタからは、主塔を越えて大きく垂れる主ケーブルと、そこから道路まで下りる細い吊り材を見分けられる。吊り材は車が走る床を支え、主ケーブルは塔の向こうで両岸のアンカーにつながる。",
+    "ビクスビー橋の写真を一緒に開くと構造を比べやすい。ビッグサーでは谷の下へ弧を描くように見え、ゴールデンゲートでは路面のはるか上から曲線が下りてくる。霧が部分的にかかった日には、見えている吊り材がどこで消えるかも面白い。"
+  ],
+  "sources": [
+    {
+      "label": "Golden Gate Bridge District・色とアールデコ",
+      "url": "https://www.goldengate.org/bridge/history-research/bridge-features/color-art-deco-styling/"
+    },
+    {
+      "label": "Golden Gate Bridge District・床版を吊る工事",
+      "url": "https://www.goldengate.org/exhibits/hanging-the-roadway-deck/"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "topic": "道路の歴史",
+  "title": "鉱山の荷車道からタイオガロードへ",
+  "summary": "テナヤ湖を通る山越えの道には、観光道路になる前の履歴がある。",
+  "spots": [
+    "tenaya",
+    "mono"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "タイオガロードの前身の一つは、1883年に銀鉱山へのアクセスのため建設されたグレート・シエラ・ワゴン・ロード。鉱山会社がタイオガ・ヒルへ資材を運ぶために造った道が、のちに公園を東西に横切る道路の建設に取り込まれた。",
+    "Day 10は谷からテナヤ湖のある高原に上がり、峠の東側でリー・バイニングとモノ湖の盆地へ下る。最初に見る花崗岩の明るい岸と、着いた先の乾いた盆地の落差が、この日の面白さ。道がどこで高原を横切り、どこから急に下るかを地図で見ておきたい。",
+    "峠が閉じていれば移動経路と宿の到着時刻が変わる。走る日の朝は、NPSの現況欄でタイオガロードを東側まで抜けられるか確かめる。"
+  ],
+  "sources": [
+    {
+      "label": "NPS・旧鉱山道とタイオガロードの整備史",
+      "url": "https://www.nps.gov/yose/learn/management/upload/Tuolumne-Wild-and-Scenic-River-Final-Comprehensive-Management-Plan-and-Environmental-Impact-Statement-Vol-3.pdf#page=418"
+    },
+    {
+      "label": "NPS・ヨセミテの道路状況",
+      "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm"
+    }
+  ]
+}

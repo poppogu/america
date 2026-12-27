@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "topic": "土木",
+  "title": "谷をまたぐ一本の弧、ビクスビー橋",
+  "summary": "ビッグサーのコンクリートアーチを、橋の荷重の流れから見てみる。",
+  "spots": [
+    "bixby",
+    "east"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "州道1号のビクスビー・クリーク橋は1932年に完成した。海へ落ち込む谷を横切る主径間は約101m。橋桁とアーチの間に柱が並び、その隙間から向こうの谷が見える。",
+    "写真で道路の真下をたどると、中央部分では柱からアーチへ、アーチから谷の両側へ荷重が伝わる。翌日に見るゴールデンゲートブリッジは、路面を上からケーブルで吊る。同じ「谷や水面の上に道を通す」仕事を、上下逆の位置にある構造が担っている。",
+    "Day 5は橋を通過する区間。アーチ全体の形は掲載写真で先に見ておくと、現地では谷の深さと対岸の取り付きに目が向く。橋の前後での撮影は、直前の駐車規制と道路状況を確認して判断したい。"
+  ],
+  "sources": [
+    {
+      "label": "Caltrans・歴史的コンクリートアーチ橋の調査",
+      "url": "https://dot.ca.gov/-/media/dot-media/programs/environmental-analysis/documents/env/concrete-arch-bridges-2004-a11y.pdf#page=31"
+    },
+    {
+      "label": "See Monterey・ビクスビー橋の訪問案内",
+      "url": "https://www.seemonterey.com/destinations/big-sur/bixby-bridge/"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "story",
+  "topic": "古生物",
+  "title": "ユタで見つかった恐竜の骨は、なぜ一か所に集まった？",
+  "summary": "休養日に自然史博物館で出会う、恐竜の骨の集まりをめぐる問い。",
+  "spots": [
+    "nhmu",
+    "double"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "クリーブランド・ロイド恐竜採掘場からは多数の恐竜化石が見つかり、その中には肉食のアロサウルスが多く含まれる。生きていた動物の数だけでなく、死んだ後の運搬や埋没、発掘で見つかりやすい骨の違いも、化石の集まり方に影響する。",
+    "ユタ自然史博物館の「Past Worlds」では、骨がなぜ集まったかの仮説を見比べ、どの説明に納得するか投票できる。骨格の迫力を味わったあとで、展示がどんな手がかりを示し、どこに未解決の部分があるかに注目したい。",
+    "この旅では博物館の翌日からモアブ周辺の岩を見る。露出した地層の色や粒の違いに目を向けると、景色ができるまでに何が堆積して、その後どう削られたかという博物館と共通の問いが生まれる。"
+  ],
+  "sources": [
+    {
+      "label": "Natural History Museum of Utah・Past Worlds展示",
+      "url": "https://nhmu.utah.edu/exhibitions/past-worlds"
+    },
+    {
+      "label": "Natural History Museum of Utah・採掘場のアロサウルス",
+      "url": "https://nhmu.utah.edu/articles/nhmu50-saving-allosaurus-graveyard"
+    },
+    {
+      "label": "NPS・アーチーズの地質",
+      "url": "https://www.nps.gov/arch/learn/nature/arches.htm"
+    }
+  ]
+}
