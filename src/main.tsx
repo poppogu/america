@@ -3,7 +3,8 @@ import {createRoot} from 'react-dom/client'
 import {Notes,NotePage} from './notes'
 import {days,weeks,gear,tasks,photos,budget,points,boundaries} from './trip.json'
 import './style.css'
-import {Coast} from './Coast'
+import {Fragment} from "react"
+import {Coast,StopPhotos} from './Coast'
 
 const pad = (n:number)=>String(n).padStart(2,'0')
 const distance = (list:typeof days)=>list.reduce((sum,d)=>sum+d.km,0).toLocaleString('en-US')+' km'
@@ -50,10 +51,10 @@ function Week({index,date}:{index:number,date:string}){
       const n=w.start+i
       const when=new Date(date+'T12:00:00')
       when.setDate(when.getDate()+n-1)
-      return <a className="row" key={n} href={'#day'+n}>
+      return <Fragment key={n}><a className="row" href={'#day'+n}>
         <b>DAY {pad(n)}<br/>{date&&when.toLocaleDateString('ja-JP',{month:'numeric',day:'numeric'})}</b>
         <strong>{d.title}</strong><span>{d.city}</span><em>{d.km?d.km+' km':d.kind}</em><i>→</i>
-      </a>
+      </a>{index===0&&<StopPhotos day={n}/> }</Fragment>
     })}
   </article>
 }

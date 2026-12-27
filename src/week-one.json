@@ -11,7 +11,14 @@
         "tag": "散歩",
         "body": "LAXのすぐそばで、波音に離着陸の音が混じる。西の水平線を眺めながら砂浜を短く往復。初日の移動は配車で。",
         "source": "ロサンゼルス郡",
-        "url": "https://beaches.lacounty.gov/dockweiler-beach/"
+        "url": "https://beaches.lacounty.gov/dockweiler-beach/",
+        "photo": {
+          "file": "dockweiler.webp",
+          "author": "Caitlinmcooper",
+          "url": "https://commons.wikimedia.org/wiki/File%3ADockweiler_Sunset.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
       }
     ]
   },
@@ -27,7 +34,14 @@
         "tag": "乗り物",
         "body": "目当ては地下収蔵庫「The Vault」。300台以上の車やバイクが並ぶ。年代によって変わるフレームやエンジンの収め方を見比べたい。Vault付きの入場条件を確認。",
         "source": "Petersen",
-        "url": "https://petersen.org/pages/petersen-exhibit/the-vault"
+        "url": "https://petersen.org/pages/petersen-exhibit/the-vault",
+        "photo": {
+          "file": "petersen.webp",
+          "author": "Socialbilitty",
+          "url": "https://commons.wikimedia.org/wiki/File%3APetersen_Automotive_Museum_Landscape_Photo_by_Socialbilitty.jpg",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
       }
     ]
   },
@@ -43,7 +57,14 @@
         "tag": "展望",
         "body": "太平洋に突き出した岬で、走ってきた海岸線を高い位置から振り返る。崖上の駐車枠はごく少数。満車ならそのまま北へ。",
         "source": "州立公園",
-        "url": "https://www.parks.ca.gov/?page_id=623"
+        "url": "https://www.parks.ca.gov/?page_id=623",
+        "photo": {
+          "file": "dume.webp",
+          "author": "Austin Neill",
+          "url": "https://commons.wikimedia.org/wiki/File%3APoint_Dume%2C_Malibu_%28Unsplash%29.jpg",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
       },
       {
         "name": "スターンズ・ワーフ",
@@ -52,7 +73,14 @@
         "tag": "港ごはん",
         "body": "宿にバイクを置いて木造桟橋へ。先端から街と山を眺め、夕食は桟橋の店でフィッシュ＆チップスを。",
         "source": "桟橋の飲食店",
-        "url": "https://stearnswharf.org/member-category/restaurants/"
+        "url": "https://stearnswharf.org/member-category/restaurants/",
+        "photo": {
+          "file": "stearns.webp",
+          "author": "Mike Peel (www.mikepeel.net)",
+          "url": "https://commons.wikimedia.org/wiki/File%3ABeach_and_Stearns_Wharf.jpg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
       }
     ]
   },
@@ -68,7 +96,14 @@
         "tag": "野生動物",
         "body": "港の遊歩道から、水面に浮かぶラッコを探す。岸から双眼鏡で、毛づくろいや食事の様子を観察。出会えなくてもモロロックを背景にひと休み。",
         "source": "Visit Morro Bay",
-        "url": "https://www.morrobay.org/things-to-dox/outdoors/wildlife-viewing/"
+        "url": "https://www.morrobay.org/things-to-dox/outdoors/wildlife-viewing/",
+        "photo": {
+          "file": "otter.webp",
+          "author": "“Mike” Michael L. Baird",
+          "url": "https://commons.wikimedia.org/wiki/File%3AAdult_Sea_Otter_in_Morro_Bay.jpg",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0/"
+        }
       },
       {
         "name": "ハースト・キャッスル",
@@ -77,7 +112,14 @@
         "tag": "建築",
         "body": "初回は大広間やダイニングを巡る Grand Rooms Tour。公式のツアーは70分、階段は約140段。受付と移動に余裕を取り、歩きやすい靴で。",
         "source": "城の公式ツアー",
-        "url": "https://hearstcastle.org/tour/grand-rooms-tour/"
+        "url": "https://hearstcastle.org/tour/grand-rooms-tour/",
+        "photo": {
+          "file": "hearst.webp",
+          "author": "Klaus Nahr",
+          "url": "https://commons.wikimedia.org/wiki/File%3AHearst_Castle_Casa_Grande.jpg",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
       }
     ]
   },
@@ -93,7 +135,14 @@
         "tag": "野生動物",
         "body": "9月から秋にかけて若いキタゾウアザラシが海から戻る。朝の短い休憩に展望エリアから観察。浜には下りず、見られたら幸運くらいで。",
         "source": "Friends of the Elephant Seal",
-        "url": "https://elephantseal.org/september-november/"
+        "url": "https://elephantseal.org/september-november/",
+        "photo": {
+          "file": "seals.webp",
+          "author": "Soundsfancy",
+          "url": "https://commons.wikimedia.org/wiki/File%3AElephant_seals_piedras_blancas.jpg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
       },
       {
         "name": "ビクスビー・クリーク橋",
@@ -102,7 +151,14 @@
         "tag": "走る道",
         "body": "谷をまたぐコンクリートアーチと断崖の海岸線が見どころ。橋周辺には駐車規制の案内がある。撮影のための停車を前提にせず、北上しながら橋を渡ろう。",
         "source": "See Monterey",
-        "url": "https://www.seemonterey.com/destinations/big-sur/bixby-bridge/"
+        "url": "https://www.seemonterey.com/destinations/big-sur/bixby-bridge/",
+        "photo": {
+          "file": "bixby.webp",
+          "author": "Asamudra at English Wikipedia",
+          "url": "https://commons.wikimedia.org/wiki/File%3ABixby_creek_bridge.jpg",
+          "license": "CC BY 3.0",
+          "terms": "https://creativecommons.org/licenses/by/3.0/"
+        }
       },
       {
         "name": "モントレーベイ水族館",
@@ -111,7 +167,14 @@
         "tag": "海の生き物",
         "body": "海沿いを走ったあと、その海の中をのぞく。高さ約8.5mのケルプの森で、群れるイワシとヒョウモンザメの泳ぐ層を見比べたい。到着が遅ければ翌朝へ。",
         "source": "水族館の展示案内",
-        "url": "https://www.montereybayaquarium.org/visit/exhibits/kelp-forest"
+        "url": "https://www.montereybayaquarium.org/visit/exhibits/kelp-forest",
+        "photo": {
+          "file": "kelp.webp",
+          "author": "Amadscientist",
+          "url": "https://commons.wikimedia.org/wiki/File%3AMonterey_Bay_Aquarium_kelp_forest.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
       }
     ]
   },
@@ -127,7 +190,14 @@
         "tag": "展望",
         "body": "サンタクルーズから海沿いを北上する途中の休憩地。灯台の裏の展望デッキへ続く木道で脚を伸ばす。塔内の見学は予定に入れない。",
         "source": "州立公園",
-        "url": "https://parks.ca.gov/AccessibleFeatures/Details/533"
+        "url": "https://parks.ca.gov/AccessibleFeatures/Details/533",
+        "photo": {
+          "file": "pigeon.webp",
+          "author": "Captain Albert E. Theberge / NOAA Corps",
+          "url": "https://commons.wikimedia.org/wiki/File%3ALighthousePigeonPointCA.jpg",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
       },
       {
         "name": "バッテリー・イースト・ビスタ",
@@ -136,7 +206,14 @@
         "tag": "展望",
         "body": "ゴールデンゲートブリッジを南側から望む。橋を渡らずに赤い鉄骨と湾を一緒に見られるのが魅力。霧が深ければ翌日の候補に。",
         "source": "公園保全団体",
-        "url": "https://www.parksconservancy.org/content/new-battery-east-vista-golden-gate-bridge-presidio"
+        "url": "https://www.parksconservancy.org/content/new-battery-east-vista-golden-gate-bridge-presidio",
+        "photo": {
+          "file": "east.webp",
+          "author": "© Frank Schulenburg",
+          "url": "https://commons.wikimedia.org/wiki/File%3AGolden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
       }
     ]
   },
@@ -152,7 +229,14 @@
         "tag": "歴史",
         "body": "出発はPier 33。湾の上から街を振り返り、島では独房棟へ。国立公園の年間パスでもフェリーは別料金。NPSが案内する正規運航会社で運航日と残席を確認。",
         "source": "米国国立公園局",
-        "url": "https://www.nps.gov/alca/planyourvisit/fees.htm"
+        "url": "https://www.nps.gov/alca/planyourvisit/fees.htm",
+        "photo": {
+          "file": "alcatraz.webp",
+          "author": "Edward Z. Yang",
+          "url": "https://commons.wikimedia.org/wiki/File%3AAlcatraz_Island.jpg",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        }
       },
       {
         "name": "フェリービルディング",
@@ -161,7 +245,14 @@
         "tag": "港ごはん",
         "body": "帰りの桟橋からエンバーカデロを南へ。マーケットで気になる店を一つ選び、湾を眺めて昼休み。船が取れない日はここから街歩きを始めよう。",
         "source": "マーケットの店舗一覧",
-        "url": "https://www.ferrybuildingmarketplace.com/shops_categories/restaurants-cafes/"
+        "url": "https://www.ferrybuildingmarketplace.com/shops_categories/restaurants-cafes/",
+        "photo": {
+          "file": "ferry.webp",
+          "author": "Radosław Botev",
+          "url": "https://commons.wikimedia.org/wiki/File%3AFerry_Building_-_San_Francisco.jpg",
+          "license": "CC BY 3.0 PL",
+          "terms": "https://creativecommons.org/licenses/by/3.0/pl/"
+        }
       }
     ]
   }

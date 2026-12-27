@@ -25,6 +25,10 @@ export function Coast({day}:{day?:number}){
       <div className="stops">{entry.spots.map((s,i)=>
         <div key={s.query} className="stop">
           <div><b>0{i+1}</b>　{s.tag} <span>{s.time}</span></div>
+          <figure className="spot-photo">
+            <a href={"./coast/"+s.photo.file} target="_blank" rel="noreferrer"><img src={"./coast/"+s.photo.file} alt={s.name+"の写真を拡大"}/></a>
+            <figcaption><a href={s.photo.url}>{s.photo.author}</a> · <a href={s.photo.terms}>{s.photo.license}</a> · 縮小表示</figcaption>
+          </figure>
           <h4>{s.name}</h4><p>{s.body}</p>
           <div className="out"><a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.query)}>地図 ↗</a>
           <a href={s.url}>{s.source} ↗</a></div>
@@ -33,5 +37,16 @@ export function Coast({day}:{day?:number}){
         {!day&&<a href={'#day'+n}>Day {n} の行程を見る →</a>}
       </div>
     </div>
+  </div>
+}
+
+export function StopPhotos({day}:{day:number}){
+  const entry=guide.find(g=>g.day===day)
+  if(!entry) return null
+  return <div className="stop-grid">
+    {entry.spots.map(s=><a key={s.query} href={'#day'+day}>
+      <img loading="lazy" src={'./coast/'+s.photo.file} alt=""/>
+      <strong>{s.name}</strong>
+    </a>)}
   </div>
 }

@@ -31,3 +31,8 @@ for(const g of coast){
   }
 }
 console.log(coast.flatMap(g=>g.spots).length+' coastal stops')
+for(const {photo} of coast.flatMap(g=>g.spots)){
+  assert(photo.author && photo.license && photo.url.startsWith('https://commons.wikimedia.org/'))
+  assert(photo.terms.startsWith('https://creativecommons.org/'))
+  assert(existsSync('public/coast/'+photo.file),photo.file)
+}
