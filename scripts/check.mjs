@@ -21,8 +21,8 @@ for(const file of files){
   assert(n.sources.every(s=>s.label && (/^https?:\/\//.test(s.url)||trip.weeks.some((_,i)=>s.url==='#w'+i))),file)
 }
 console.log(trip.days.length+' days, '+trip.days.reduce((sum,d)=>sum+d.km,0)+' km, '+files.length+' notes')
-const coast=read('src/week-one.json')
-assert.deepEqual(coast.map(g=>g.day),[1,2,3,4,5,6,7])
+const coast=[...read('src/week-one.json'),...read('src/inland.json')]
+assert.deepEqual(coast.map(g=>g.day),trip.days.map((_,i)=>i+1))
 for(const g of coast){
   assert(g.title && g.tip && g.spots.length)
   for(const s of g.spots){
@@ -30,7 +30,7 @@ for(const g of coast){
     assert.equal(new URL(s.url).protocol,'https:')
   }
 }
-console.log(coast.flatMap(g=>g.spots).length+' coastal stops')
+console.log(coast.flatMap(g=>g.spots).length+' photo stops')
 for(const {photo} of coast.flatMap(g=>g.spots)){
   assert(photo.author && photo.license && photo.url.startsWith('https://commons.wikimedia.org/'))
   assert(photo.terms.startsWith('https://creativecommons.org/'))

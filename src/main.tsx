@@ -4,7 +4,7 @@ import {Notes,NotePage} from './notes'
 import {days,weeks,gear,tasks,photos,budget,points,boundaries} from './trip.json'
 import './style.css'
 import {Fragment} from "react"
-import {Coast,StopPhotos} from './Coast'
+import {StopGuide,StopPhotos} from './StopGuide'
 
 const pad = (n:number)=>String(n).padStart(2,'0')
 const distance = (list:typeof days)=>list.reduce((sum,d)=>sum+d.km,0).toLocaleString('en-US')+' km'
@@ -46,7 +46,7 @@ function Week({index,date}:{index:number,date:string}){
         {[3,4,9].includes(p.id)&&<a href="https://creativecommons.org/licenses/by-sa/3.0/"> · CC BY-SA 3.0</a>}
         {p.id===8&&<a href="https://creativecommons.org/licenses/by/2.0/"> · CC BY 2.0</a>}</figcaption>
       </figure>)}</div>
-    {index===0&&<Coast/>}
+    <StopGuide week={index}/>
     {list.map((d,i)=>{
       const n=w.start+i
       const when=new Date(date+'T12:00:00')
@@ -54,7 +54,7 @@ function Week({index,date}:{index:number,date:string}){
       return <Fragment key={n}><a className="row" href={'#day'+n}>
         <b>DAY {pad(n)}<br/>{date&&when.toLocaleDateString('ja-JP',{month:'numeric',day:'numeric'})}</b>
         <strong>{d.title}</strong><span>{d.city}</span><em>{d.km?d.km+' km':d.kind}</em><i>→</i>
-      </a>{index===0&&<StopPhotos day={n}/> }</Fragment>
+      </a><StopPhotos day={n}/></Fragment>
     })}
   </article>
 }
@@ -66,7 +66,7 @@ function Day({n}:{n:number}){
     <p>{d.description}</p><aside>{d.note}</aside>
     <h3>立ち寄り候補と到着地</h3>
     {[...new Set([...d.spots,d.destination])].map(q=><div key={q}><a className="map" href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}>{q} ↗</a></div>)}
-    <Coast day={n}/>
+    <StopGuide day={n}/>
     <Notes day={n}/>
     <footer>{n>1&&<a href={'#day'+(n-1)}>← Day {n-1}</a>}
       <a href={'#w'+weeks.filter(w=>w.start<=n).map((_,i)=>i).pop()}>週の一覧</a>
@@ -105,7 +105,7 @@ function App(){
   const n=Number(hash.match(/^day(\d+)$/)?.[1])
   return <><nav id="top"><a href="#top">◆ THE WEST LOOP</a>
     {weeks.map((_,i)=><a key={i} href={'#w'+i}>Week {i+1}</a>)}
-    <a href="#coast">海岸ガイド</a><a href="#notes">調査メモ</a><a href="#prep">準備</a></nav>
+    <a href="#notes">調査メモ</a><a href="#prep">準備</a></nav>
     {days[n-1]?<main><Day n={n}/></main>:hash.startsWith('note-')?<main><NotePage id={hash.slice(5)}/></main>:<Home/>}</>
 }
 createRoot(document.getElementById('root')!).render(<App/>)

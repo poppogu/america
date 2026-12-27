@@ -1,0 +1,627 @@
+[
+  {
+    "day": 8,
+    "title": "谷の入口で山の形を覚える",
+    "tip": "到着が遅くなったら翌日の谷内観光にまとめる。",
+    "spots": [
+      {
+        "url": "https://www.nps.gov/yose/learn/nature/scenic-vistas-tunnel-view.htm",
+        "query": "Tunnel View Yosemite",
+        "photo": {
+          "file": "tunnel.webp",
+          "author": "Ted Wakabayashi",
+          "url": "https://commons.wikimedia.org/wiki/File:Tunnel_view%2C_Yosemite.jpg",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "name": "トンネルビュー",
+        "tag": "展望",
+        "time": "20分",
+        "body": "左にエル・キャピタン、奥にハーフドーム。谷を一枚に収めたら、翌日は同じ岩を違う角度から探してみよう。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "title": "谷底と山上から同じ岩を見る",
+    "tip": "山上までの往復は別途必要。道路が閉まっている日は谷底の散策に絞る。",
+    "spots": [
+      {
+        "url": "https://www.nps.gov/places/000/glacier-point.htm",
+        "query": "Glacier Point Yosemite",
+        "photo": {
+          "file": "glacier.webp",
+          "author": "Eeekster",
+          "url": "https://commons.wikimedia.org/wiki/File:Glacier-point.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "グレイシャー・ポイント",
+        "tag": "展望",
+        "time": "30〜45分",
+        "body": "ハーフドームと足元の谷を一望。昨日は遠くに見えた岩の丸みと切り立った面を見比べる。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "title": "峠を挟んで二つの湖へ",
+    "tip": "タイオガロードが通れない場合は東側への移動そのものを再計画。湖の順番だけを変えても迂回できない。",
+    "spots": [
+      {
+        "url": "https://www.nps.gov/places/000/tenaya-lake.htm",
+        "query": "Tenaya Lake",
+        "photo": {
+          "file": "tenaya.webp",
+          "author": "Eaefremov",
+          "url": "https://commons.wikimedia.org/wiki/File:TenayaLake.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "テナヤ湖",
+        "tag": "湖畔",
+        "time": "20〜30分",
+        "body": "タイオガロード沿いで足を伸ばす。水際の白い花崗岩と、湖の向こうに続く丸い岩山を一緒に眺めたい。",
+        "source": "米国国立公園局"
+      },
+      {
+        "url": "https://parks.ca.gov/?page_id=514",
+        "query": "Mono Lake South Tufa Area",
+        "photo": {
+          "file": "mono.webp",
+          "author": "Vezoy",
+          "url": "https://commons.wikimedia.org/wiki/File:Mono_Lake_Tufa.JPG",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "モノ湖・サウストゥファ",
+        "tag": "散策",
+        "time": "45〜60分",
+        "body": "峠を越えた先は、石灰質の塔が立つ塩湖。湖畔の遊歩道から水面と奇岩の重なりを探す。南岸への寄り道は日没まで余裕がある場合に。",
+        "source": "州立公園"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "title": "タホ湖を見下ろすカーブへ",
+    "tip": "宿から西岸への往復時間を確保。駐車場所が混んでいれば湖畔で休憩して戻る。",
+    "spots": [
+      {
+        "url": "https://parks.ca.gov/?lang=en&page_id=25950",
+        "query": "Emerald Bay Lake Tahoe",
+        "photo": {
+          "file": "emerald.webp",
+          "author": "Blake Everett",
+          "url": "https://commons.wikimedia.org/wiki/File:Emerald_Bay%2C_Lake_Tahoe_01.jpg",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+        },
+        "name": "エメラルドベイ",
+        "tag": "展望",
+        "time": "20〜40分",
+        "body": "湖の青から浅瀬の緑へ色が変わる入り江。湾に浮かぶ小島を目印に、上から地形を見渡そう。",
+        "source": "州立公園"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "title": "山から乾いた平原へ",
+    "tip": "リノで昼食と給油を済ませ、午後のI-80に時間を残す。",
+    "spots": [
+      {
+        "url": "https://www.visitrenotahoe.com/regions/reno-nevada",
+        "query": "Reno Arch N Virginia Street",
+        "photo": {
+          "file": "reno.webp",
+          "author": "Ken Lund",
+          "url": "https://commons.wikimedia.org/wiki/File:Reno_Arch%2C_Reno%2C_Nevada.jpg",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        "name": "リノ・アーチ",
+        "tag": "街歩き",
+        "time": "15〜25分",
+        "body": "バージニア通りに架かる街の看板。市街地に寄るなら、駐車して歩道から記念の一枚を。移動を優先する日は通過で十分。",
+        "source": "Visit Reno Tahoe"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "title": "白い塩原は短い休憩に",
+    "tip": "約570kmの最長日。エルコで疲労と残り時間を見て、必要なら一泊して翌日の予定を減らす。",
+    "spots": [
+      {
+        "url": "https://www.blm.gov/visit/bonneville-salt-flats",
+        "query": "Bonneville Salt Flats International Speedway Access Road",
+        "photo": {
+          "file": "salt.webp",
+          "author": "Promking at en.wikipedia",
+          "url": "https://commons.wikimedia.org/wiki/File:Bonneville_Salt_Flats.jpg",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "name": "ボンネビル塩原",
+        "tag": "景観",
+        "time": "15〜30分",
+        "body": "遠くの山と白い地面の境が一本の線に見える。見学はアクセス路の終点付近から。バイクは塩原へ持ち込まない。",
+        "source": "米国土地管理局"
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "title": "休養日にユタの地形を予習",
+    "tip": "前日から移動がずれ込んだら、洗濯と休養を優先する。",
+    "spots": [
+      {
+        "url": "https://nhmu.utah.edu/about/our-building",
+        "query": "Natural History Museum of Utah",
+        "photo": {
+          "file": "nhmu.webp",
+          "author": "Jim Nista",
+          "url": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_of_Utah.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "ユタ自然史博物館",
+        "tag": "博物館",
+        "time": "90〜120分",
+        "body": "地層を思わせる建物に入り、恐竜の化石やユタの自然史をたどる。明日から見る赤い岩を想像しながら回りたい。",
+        "source": "博物館公式"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "title": "川に沿ってモアブへ",
+    "tip": "州道128号を経由する場合は直行ルートとの差を確認。遅い時間は翌朝に短い往復でも楽しめる。",
+    "spots": [
+      {
+        "url": "https://www.discovermoab.com/places-to-go/scenic-byways/scenic-byway-u-128/",
+        "query": "Utah 128 Colorado River Bridge Moab",
+        "photo": {
+          "file": "river.webp",
+          "author": "Ken Lund",
+          "url": "https://commons.wikimedia.org/wiki/File:Utah_State_Route_128_Along_Colorado_River_Near_Moab%2C_Utah_(2408380052).jpg",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        "name": "州道128号・コロラド川峡谷",
+        "tag": "走る道",
+        "time": "30〜60分",
+        "body": "川の流れに沿って視界が開き、次のカーブで赤い壁が近づく。モアブ側からならコロラド川の橋付近を起点に。",
+        "source": "Discover Moab"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "title": "歩く距離でアーチを選ぶ",
+    "tip": "暑い日や疲れが残る日はダブルアーチだけに。長い方を歩くなら朝の涼しい時間に出発する。",
+    "spots": [
+      {
+        "url": "https://home.nps.gov/arch/planyourvisit/delicate-arch.htm",
+        "query": "Wolfe Ranch Trailhead Arches",
+        "photo": {
+          "file": "delicate.webp",
+          "author": "Trevor Bolliger",
+          "url": "https://commons.wikimedia.org/wiki/File:Delicate_Arch%2C_Utah.JPG",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "name": "デリケートアーチ",
+        "tag": "ハイク",
+        "time": "2〜3時間",
+        "body": "独立したアーチまで往復約4.8km。近くまで歩くルートと遠くから眺める展望台では出発地点が違う。",
+        "source": "米国国立公園局"
+      },
+      {
+        "url": "https://www.nps.gov/places/double-arch.htm",
+        "query": "Double Arch Trailhead Utah",
+        "photo": {
+          "file": "double.webp",
+          "author": "Jlmachlin",
+          "url": "https://commons.wikimedia.org/wiki/File:Double_Arch%2C_Arches_National_Park%2C_Utah.jpg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "name": "ダブルアーチ",
+        "tag": "散策",
+        "time": "30〜45分",
+        "body": "緩い坂の先で、二本の巨大な岩の弧が一端を共有している。足元から見上げると重なり方がよく分かる。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "title": "峠越えの前に温泉で休む",
+    "tip": "宿に荷物を置いてから水着を持って出かける。到着が遅ければ翌朝の天候確認と睡眠を優先。",
+    "spots": [
+      {
+        "url": "https://www.visitouray.com/ourayhotspringspool",
+        "query": "Ouray Hot Springs Pool",
+        "photo": {
+          "file": "ouray.webp",
+          "author": "DiScience",
+          "url": "https://commons.wikimedia.org/wiki/File:Ouray_Hot_Springs_Pool.jpg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "name": "ユーレイ温泉プール",
+        "tag": "温泉",
+        "time": "60〜90分",
+        "body": "山に囲まれた屋外の温泉プール。岩壁を眺めながら、長い移動で固まった肩と脚を休めたい。",
+        "source": "Visit Ouray"
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "title": "距離よりも峠の天候で決める",
+    "tip": "US-550の規制を確認。霧や雪で見通しが悪ければ出発を見合わせる。",
+    "spots": [
+      {
+        "url": "https://www.cotrip.org/",
+        "query": "Red Mountain Pass US 550 Colorado",
+        "photo": {
+          "file": "redpass.webp",
+          "author": "Eleaf",
+          "url": "https://commons.wikimedia.org/wiki/File:Red_Mountain_Pass.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "レッドマウンテン峠",
+        "tag": "走る道",
+        "time": "通過中心",
+        "body": "ユーレイからシルバートンへ向かう山道。赤茶色の山肌と針葉樹の色の差が見どころ。写真は駐車できる場所から。",
+        "source": "COtrip 道路情報"
+      },
+      {
+        "url": "https://www.colorado.com/destinations/silverton",
+        "query": "Greene Street Silverton CO",
+        "photo": {
+          "file": "silverton.webp",
+          "author": "Nationalparks",
+          "url": "https://commons.wikimedia.org/wiki/File:Downtownsilverton.JPG",
+          "license": "CC BY-SA 2.5",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.5/"
+        },
+        "name": "シルバートン旧市街",
+        "tag": "昼休み",
+        "time": "45〜60分",
+        "body": "峠を下りたら、鉱山町の面影を残すグリーン通りで昼休み。色の違う建物の間から山の稜線がのぞく。",
+        "source": "Colorado 観光局"
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "title": "遺跡か夕景か、先に決める",
+    "tip": "モニュメントバレーの夕景を優先。メサヴェルデは公園入口からの往復時間も含めて判断する。",
+    "spots": [
+      {
+        "url": "https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm",
+        "query": "Cliff Palace Mesa Verde",
+        "photo": {
+          "file": "cliff.webp",
+          "author": "Ronald J Scott",
+          "url": "https://commons.wikimedia.org/wiki/File:Cliff_Palace_Mesa_Verde.jpeg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "name": "メサヴェルデ・クリフパレス",
+        "tag": "遺跡",
+        "time": "半日枠",
+        "body": "岩のひさしの下に住居が並ぶ。内部まで見たい場合はツアーの予約条件を確認し、別日に分ける案も検討。写真は1986年撮影。",
+        "source": "米国国立公園局"
+      },
+      {
+        "url": "https://navajonationparks.org/visit/monument-valley/",
+        "query": "Forrest Gump Point Utah",
+        "photo": {
+          "file": "us163.webp",
+          "author": "Adbar",
+          "url": "https://commons.wikimedia.org/wiki/File:US_163_Monument_Valley.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "モニュメントバレー・US-163",
+        "tag": "走る道",
+        "time": "20〜30分",
+        "body": "一直線の道の先に岩塔が並ぶ。撮影は道路の外から。谷の未舗装路には入らず、舗装路と展望エリアを中心に楽しむ。",
+        "source": "ナバホ・ネーション"
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "title": "ダムと湖を両側から眺める",
+    "tip": "ページ到着後の短い散策に。ボートに乗る場合は集合場所と時刻を先に決める。",
+    "spots": [
+      {
+        "url": "https://www.usbr.gov/uc/rm/crsp/gc/index.html",
+        "query": "Carl Hayden Visitor Center",
+        "photo": {
+          "file": "glen.webp",
+          "author": "© 2006 Sascha Brück",
+          "url": "https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "グレンキャニオンダム",
+        "tag": "土木",
+        "time": "30分",
+        "body": "峡谷をまたぐ橋と、コロラド川をせき止める巨大な堤体を見比べる。外から構造を眺めるだけでも面白い。",
+        "source": "米国開拓局"
+      },
+      {
+        "url": "https://www.nps.gov/glca/index.htm",
+        "query": "Wahweap Overlook Page AZ",
+        "photo": {
+          "file": "powell.webp",
+          "author": "Justin Brockie",
+          "url": "https://commons.wikimedia.org/wiki/File:Lake_Powell.jpg",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        "name": "パウエル湖",
+        "tag": "湖畔",
+        "time": "30〜60分",
+        "body": "湖に向かって伸びる赤い岩と青い水面が対照的。ワーウィープ周辺で、入り組んだ岸の形を上から眺めたい。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "title": "岩の尖塔に影が伸びる時間へ",
+    "tip": "明るいうちに展望台に着き、帰りの道と気温を確認してから散策を始める。",
+    "spots": [
+      {
+        "url": "https://www.nps.gov/brca/planyourvisit/viewpoints.htm",
+        "query": "Sunset Point Bryce Canyon Utah",
+        "photo": {
+          "file": "sunset.webp",
+          "author": "Daniel Mayer",
+          "url": "https://commons.wikimedia.org/wiki/File:Sunset_Point_at_Bryce_Canyon_NP.jpeg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "ブライスキャニオン・サンセットポイント",
+        "tag": "展望",
+        "time": "30〜45分",
+        "body": "オレンジ色の石柱がびっしり並ぶ斜面を上から眺める。時間があれば縁に沿って少し歩き、柱が重なる角度の違いを楽しもう。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "title": "ザイオンを抜けてラスベガスへ",
+    "tip": "東口から西側まで通り抜けられるかを前夜に確認。一部区間だけの開通なら経路と所要時間を計算し直す。",
+    "spots": [
+      {
+        "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+        "query": "Zion Mount Carmel Highway Utah",
+        "photo": {
+          "file": "zion.webp",
+          "author": "Crevans at English Wikipedia",
+          "url": "https://commons.wikimedia.org/wiki/File:Zion-Mount_Carmel_Highway.JPG",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "name": "ザイオン・マウントカーメル・ハイウェイ",
+        "tag": "走る道",
+        "time": "走行＋休憩30分",
+        "body": "東側の縞模様の岩肌から、トンネルを経て大きな峡谷へ。長距離の日なので谷奥のトレイルは別の機会に。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "title": "バイクを置いて夜の街へ",
+    "tip": "昼は洗濯と点検。夜だけ外に出て、翌日の砂漠走行に備える。",
+    "spots": [
+      {
+        "url": "https://www.thesphere.com/faqs",
+        "query": "Sphere Las Vegas Nevada",
+        "photo": {
+          "file": "sphere.webp",
+          "author": "Shelby L. Bell",
+          "url": "https://commons.wikimedia.org/wiki/File:Sphere_-_Las_Vegas_(53685825749).jpg",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        "name": "スフィア",
+        "tag": "夜景",
+        "time": "20〜40分",
+        "body": "外壁が映像で一変する様子を歩道から眺める。館内公演を見る場合は別枠で、開演時刻と手荷物の条件を確認。",
+        "source": "Sphere 公式"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "title": "巨大ダムから旧道の歴史へ",
+    "tip": "午前はダム、午後はキングマン。到着が遅れたら博物館は翌朝へ回す。",
+    "spots": [
+      {
+        "url": "https://www.usbr.gov/lc/hooverdam/",
+        "query": "Hoover Dam Visitor Center",
+        "photo": {
+          "file": "hoover.webp",
+          "author": "Joe Flood",
+          "url": "https://commons.wikimedia.org/wiki/File:Hoover_Dam.jpg",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        "name": "フーバーダム",
+        "tag": "土木",
+        "time": "45〜75分",
+        "body": "コンクリートの堤体が峡谷の両側に食い込む形を眺める。発電所ツアーを追加するときは、入場手続きと見学時間を別に取る。",
+        "source": "米国開拓局"
+      },
+      {
+        "url": "https://www.explorekingman.com/heart-of-66-kingman/",
+        "query": "Arizona Route 66 Museum Kingman",
+        "photo": {
+          "file": "powerhouse.webp",
+          "author": "G. Edward Johnson",
+          "url": "https://commons.wikimedia.org/wiki/File:Powerhouse_roadside_attraction_Kingman_AZ_1726-04-05_17-35-15_1.jpg",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "name": "キングマン・パワーハウス",
+        "tag": "博物館",
+        "time": "45〜60分",
+        "body": "旧発電所を利用したルート66博物館。翌日走る旧道がどんな時代に人や物を運んだのか、展示を見てから走りたい。",
+        "source": "Explore Kingman"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "title": "旧道の峠とロバの町",
+    "tip": "シットグリーブス峠のカーブを抜けて町へ。動物が道路に出てくることを想定してゆっくり進む。",
+    "spots": [
+      {
+        "url": "https://www.visitarizona.com/places/cities/oatman",
+        "query": "Oatman Arizona",
+        "photo": {
+          "file": "oatman.webp",
+          "author": "Marine 69-71",
+          "url": "https://commons.wikimedia.org/wiki/File:Oatman-Burro.jpg",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "name": "オートマン",
+        "tag": "街歩き",
+        "time": "45〜60分",
+        "body": "木造の店が並ぶ旧道沿いにロバが現れることも。バイクを置いて、店先の看板や古い建物を歩いて見て回る。",
+        "source": "Arizona 観光局"
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "title": "砂漠の奇岩は短い散歩で",
+    "tip": "約375kmの移動日。暑さが厳しければ長い周回コースは省き、舗装路から近い見どころに絞る。",
+    "spots": [
+      {
+        "url": "https://home.nps.gov/jotr/planyourvisit/skullrock.htm",
+        "query": "Skull Rock Joshua Tree National Park",
+        "photo": {
+          "file": "skull.webp",
+          "author": "Qfl247",
+          "url": "https://commons.wikimedia.org/wiki/File:SkullRock.JPG",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "ジョシュアツリー・スカルロック",
+        "tag": "奇岩",
+        "time": "15〜25分",
+        "body": "目のくぼみのような穴が並ぶ大岩。正面で頭蓋骨の形を見つけたら、少し横に移って岩の丸みを見比べよう。",
+        "source": "米国国立公園局"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "title": "砂漠の街から山の上へ",
+    "tip": "遅れを吸収する予備日。秋の定期整備で運休する場合があるので、営業日を確認してから決める。",
+    "spots": [
+      {
+        "url": "https://pstramway.com/about-us/",
+        "query": "Palm Springs Aerial Tramway Valley Station",
+        "photo": {
+          "file": "tram.webp",
+          "author": "Der-wuppertaler",
+          "url": "https://commons.wikimedia.org/wiki/File:USA_CA_PalmSprings_AerialTram_001_2013.jpg",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "name": "パームスプリングス・エリアルトラムウェイ",
+        "tag": "展望",
+        "time": "2〜3時間",
+        "body": "約10分の乗車で標高約2,600mの山頂駅へ。展望デッキから砂漠を見下ろす。山上用の上着も一枚持っていこう。",
+        "source": "トラム公式"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "title": "太平洋に戻って旅を締める",
+    "tip": "レンタル返却時刻から逆算。渋滞で余裕がなければ桟橋は翌日に回す。",
+    "spots": [
+      {
+        "url": "https://www.santamonicapier.org/",
+        "query": "Santa Monica Pier",
+        "photo": {
+          "file": "pier.webp",
+          "author": "Ken Lund",
+          "url": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier%2C_Santa_Monica%2C_California_(3125722688).jpg",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        "name": "サンタモニカ・ピア",
+        "tag": "記念撮影",
+        "time": "30〜60分",
+        "body": "ルート66の終点を記念する看板と観覧車を探し、桟橋から太平洋を眺める。初日に見た海へ戻ってきた実感が湧く場所。",
+        "source": "桟橋公式"
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "title": "最後の夜は街を一望",
+    "tip": "初週に博物館を見送っていれば昼に訪問。荷造りを済ませてから夕方の展望へ。",
+    "spots": [
+      {
+        "url": "https://griffithobservatory.org/visit/",
+        "query": "Griffith Observatory Los Angeles",
+        "photo": {
+          "file": "griffith.webp",
+          "author": "Wheelofphotos",
+          "url": "https://commons.wikimedia.org/wiki/File:GriffithObservatory.jpg",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "name": "グリフィス天文台",
+        "tag": "夜景",
+        "time": "60〜90分",
+        "body": "日が落ちる前に街の広がりを見渡し、道路に沿って光が連なるまで待つ。館内の開館日と屋外の利用時間は別に確認。",
+        "source": "天文台公式"
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "title": "搭乗までの短い建築散歩",
+    "tip": "空港ではチェックインと保安検査が最優先。ターミナルへの移動中に見えたら楽しむ程度で。",
+    "spots": [
+      {
+        "url": "https://www.flylax.com/sites/lax/files/documents/FS%20-%20Theme%20Building.pdf#page=1",
+        "query": "Theme Building Los Angeles International Airport",
+        "photo": {
+          "file": "lax.webp",
+          "author": "Dax Castro",
+          "url": "https://commons.wikimedia.org/wiki/File:LAX_Theme_Building_in_Los_Angeles.jpg",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "name": "LAX テーマビルディング",
+        "tag": "建築",
+        "time": "車窓から",
+        "body": "空港中央の白いアーチと円盤形の建物。外観だけを目印にし、見学のためのターミナル移動は予定に入れない。",
+        "source": "LAX 公式資料"
+      }
+    ]
+  }
+]
