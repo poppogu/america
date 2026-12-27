@@ -3,6 +3,7 @@ import {createRoot} from 'react-dom/client'
 import {Notes,NotePage} from './notes'
 import {days,weeks,gear,tasks,photos,budget,points,boundaries} from './trip.json'
 import './style.css'
+import {WeekMap} from './WeekMap'
 import {Fragment} from "react"
 import {StopGuide,StopPhotos} from './StopGuide'
 
@@ -14,20 +15,18 @@ function useStored(key:string,initial:string){
 }
 
 function RouteMap(){
-  const [week,set]=useState(0)
   const edges=[0,5,13,21,30]
   const xy=([x,y]:(number|string)[])=>[60+(+x+124.7)*45,46+(42.8- +y)*48]
   return <article><b>ROUTE OVERVIEW</b><h2>西部5州を一周する</h2>
-    {[0,1,2,3,4].map(i=><button key={i} aria-pressed={i===week} onClick={()=>set(i)}>{i?'Week '+i:'全体'}</button>)}
+    {weeks.map((w,i)=><button key={w.start} onClick={()=>{location.hash='map'+(i+1)}}>Week {i+1} ↗</button>)}
     <svg viewBox="0 0 1000 570" role="img" aria-label="ロサンゼルス発着の周遊ルート概略図">
       {boundaries.map((b,i)=><polygon key={i} points={b.map(xy).join(' ')} fill="#f6e6c9" stroke="#baa88a"/>)}
       {weeks.map((_,i)=><polyline key={i} points={points.slice(edges[i],edges[i+1]+1).map(xy).join(' ')}
-        fill="none" stroke={['#167791','#34724d','#bd4d1a','#73518a'][i]} strokeWidth="5" opacity={!week||week===i+1?1:.15}/>)}
+        fill="none" stroke={['#167791','#34724d','#bd4d1a','#73518a'][i]} strokeWidth="5"/>)}
       {points.slice(0,-1).map((p,i)=>{
         const [x,y]=xy(p)
-        if(week && (i<edges[week-1]||i>edges[week])) return null
         return <g key={i}><circle cx={x} cy={y} r="5"/>
-          {(week||[0,5,6,8,10,13,14,16,19,23,28].includes(i))&&
+          {([0,5,6,8,10,13,14,16,19,23,28].includes(i))&&
           <text x={x+ +p[3]} y={y+ +p[4]} textAnchor={+p[3]<0?'end':'start'}>{p[2]}</text>}</g>
       })}
     </svg>線は経由地を結ぶ概略。実際の道路とは異なります。
@@ -40,6 +39,7 @@ function Week({index,date}:{index:number,date:string}){
   return <article id={'w'+index}>
     <section><div><b>WEEK {pad(index+1)}</b><h2>{w.name}</h2></div><strong>{distance(list)}</strong></section>
     <p>{w.intro}</p>
+    <WeekMap week={index}/>
     <div className="gallery">{photos.filter(p=>[[2],[3,4],[7,8,9],[12]][index].includes(p.id)).map(p=>
       <figure key={p.id}><img loading="lazy" src={'./photo'+p.id+'.jpg'} alt={p.alt}/>
         <figcaption>{p.alt}<br/><a href={p.url}>{p.credit}</a>

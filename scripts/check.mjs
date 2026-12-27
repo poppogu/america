@@ -36,3 +36,9 @@ for(const {photo} of coast.flatMap(g=>g.spots)){
   assert(photo.terms.startsWith('https://creativecommons.org/'))
   assert(existsSync('public/coast/'+photo.file),photo.file)
 }
+for(const {day,spots} of coast){
+  for(const {lat,lng,name} of spots){
+    assert(Number.isFinite(lat)&&lat>31&&lat<43&&Number.isFinite(lng)&&lng>-125&&lng< -102,
+      'Invalid map coordinates for Day '+day+' '+name)
+  }
+}

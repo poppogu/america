@@ -6,6 +6,8 @@
     "spots": [
       {
         "url": "https://www.nps.gov/yose/learn/nature/scenic-vistas-tunnel-view.htm",
+        "lat": 37.7156,
+        "lng": -119.6773,
         "query": "Tunnel View Yosemite",
         "photo": {
           "file": "tunnel.webp",
@@ -29,6 +31,8 @@
     "spots": [
       {
         "url": "https://www.nps.gov/places/000/glacier-point.htm",
+        "lat": 37.7308,
+        "lng": -119.5738,
         "query": "Glacier Point Yosemite",
         "photo": {
           "file": "glacier.webp",
@@ -52,6 +56,8 @@
     "spots": [
       {
         "url": "https://www.nps.gov/places/000/tenaya-lake.htm",
+        "lat": 37.8308,
+        "lng": -119.4583,
         "query": "Tenaya Lake",
         "photo": {
           "file": "tenaya.webp",
@@ -68,6 +74,8 @@
       },
       {
         "url": "https://parks.ca.gov/?page_id=514",
+        "lat": 37.9388,
+        "lng": -119.027,
         "query": "Mono Lake South Tufa Area",
         "photo": {
           "file": "mono.webp",
@@ -91,6 +99,8 @@
     "spots": [
       {
         "url": "https://parks.ca.gov/?lang=en&page_id=25950",
+        "lat": 38.9776,
+        "lng": -120.0941,
         "query": "Emerald Bay Lake Tahoe",
         "photo": {
           "file": "emerald.webp",
@@ -114,6 +124,8 @@
     "spots": [
       {
         "url": "https://www.visitrenotahoe.com/regions/reno-nevada",
+        "lat": 39.5281,
+        "lng": -119.8137,
         "query": "Reno Arch N Virginia Street",
         "photo": {
           "file": "reno.webp",
@@ -137,6 +149,8 @@
     "spots": [
       {
         "url": "https://www.blm.gov/visit/bonneville-salt-flats",
+        "lat": 40.7626,
+        "lng": -113.8959,
         "query": "Bonneville Salt Flats International Speedway Access Road",
         "photo": {
           "file": "salt.webp",
@@ -160,6 +174,8 @@
     "spots": [
       {
         "url": "https://nhmu.utah.edu/about/our-building",
+        "lat": 40.764,
+        "lng": -111.823,
         "query": "Natural History Museum of Utah",
         "photo": {
           "file": "nhmu.webp",
@@ -183,6 +199,8 @@
     "spots": [
       {
         "url": "https://www.discovermoab.com/places-to-go/scenic-byways/scenic-byway-u-128/",
+        "lat": 38.6018,
+        "lng": -109.5757,
         "query": "Utah 128 Colorado River Bridge Moab",
         "photo": {
           "file": "river.webp",
@@ -206,6 +224,8 @@
     "spots": [
       {
         "url": "https://home.nps.gov/arch/planyourvisit/delicate-arch.htm",
+        "lat": 38.7358,
+        "lng": -109.5203,
         "query": "Wolfe Ranch Trailhead Arches",
         "photo": {
           "file": "delicate.webp",
@@ -222,6 +242,8 @@
       },
       {
         "url": "https://www.nps.gov/places/double-arch.htm",
+        "lat": 38.6886,
+        "lng": -109.5384,
         "query": "Double Arch Trailhead Utah",
         "photo": {
           "file": "double.webp",
@@ -245,6 +267,8 @@
     "spots": [
       {
         "url": "https://www.visitouray.com/ourayhotspringspool",
+        "lat": 38.029,
+        "lng": -107.6726,
         "query": "Ouray Hot Springs Pool",
         "photo": {
           "file": "ouray.webp",
@@ -268,6 +292,8 @@
     "spots": [
       {
         "url": "https://www.cotrip.org/",
+        "lat": 37.8989,
+        "lng": -107.7119,
         "query": "Red Mountain Pass US 550 Colorado",
         "photo": {
           "file": "redpass.webp",
@@ -284,6 +310,8 @@
       },
       {
         "url": "https://www.colorado.com/destinations/silverton",
+        "lat": 37.812,
+        "lng": -107.664,
         "query": "Greene Street Silverton CO",
         "photo": {
           "file": "silverton.webp",
@@ -307,6 +335,8 @@
     "spots": [
       {
         "url": "https://www.nps.gov/meve/planyourvisit/cliff_dwelling_tours.htm",
+        "lat": 37.1667,
+        "lng": -108.4729,
         "query": "Cliff Palace Mesa Verde",
         "photo": {
           "file": "cliff.webp",
@@ -323,6 +353,8 @@
       },
       {
         "url": "https://navajonationparks.org/visit/monument-valley/",
+        "lat": 37.1017,
+        "lng": -109.9908,
         "query": "Forrest Gump Point Utah",
         "photo": {
           "file": "us163.webp",
@@ -346,6 +378,8 @@
     "spots": [
       {
         "url": "https://www.usbr.gov/uc/rm/crsp/gc/index.html",
+        "lat": 36.936,
+        "lng": -111.4863,
         "query": "Carl Hayden Visitor Center",
         "photo": {
           "file": "glen.webp",
@@ -362,6 +396,8 @@
       },
       {
         "url": "https://www.nps.gov/glca/index.htm",
+        "lat": 36.969,
+        "lng": -111.4991,
         "query": "Wahweap Overlook Page AZ",
         "photo": {
           "file": "powell.webp",
@@ -385,6 +421,8 @@
     "spots": [
       {
         "url": "https://www.nps.gov/brca/planyourvisit/viewpoints.htm",
+        "lat": 37.6227,
+        "lng": -112.1661,
         "query": "Sunset Point Bryce Canyon Utah",
         "photo": {
           "file": "sunset.webp",
@@ -408,6 +446,8 @@
     "spots": [
       {
         "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+        "lat": 37.211,
+        "lng": -112.9583,
         "query": "Zion Mount Carmel Highway Utah",
         "photo": {
           "file": "zion.webp",
@@ -431,6 +471,8 @@
     "spots": [
       {
         "url": "https://www.thesphere.com/faqs",
+        "lat": 36.1211,
+        "lng": -115.1619,
         "query": "Sphere Las Vegas Nevada",
         "photo": {
           "file": "sphere.webp",
@@ -454,6 +496,8 @@
     "spots": [
       {
         "url": "https://www.usbr.gov/lc/hooverdam/",
+        "lat": 36.0161,
+        "lng": -114.738,
         "query": "Hoover Dam Visitor Center",
         "photo": {
           "file": "hoover.webp",
@@ -470,6 +514,8 @@
       },
       {
         "url": "https://www.explorekingman.com/heart-of-66-kingman/",
+        "lat": 35.1894,
+        "lng": -114.0589,
         "query": "Arizona Route 66 Museum Kingman",
         "photo": {
           "file": "powerhouse.webp",
@@ -493,6 +539,8 @@
     "spots": [
       {
         "url": "https://www.visitarizona.com/places/cities/oatman",
+        "lat": 35.0275,
+        "lng": -114.3839,
         "query": "Oatman Arizona",
         "photo": {
           "file": "oatman.webp",
@@ -516,6 +564,8 @@
     "spots": [
       {
         "url": "https://home.nps.gov/jotr/planyourvisit/skullrock.htm",
+        "lat": 33.9979,
+        "lng": -116.0598,
         "query": "Skull Rock Joshua Tree National Park",
         "photo": {
           "file": "skull.webp",
@@ -539,6 +589,8 @@
     "spots": [
       {
         "url": "https://pstramway.com/about-us/",
+        "lat": 33.8399,
+        "lng": -116.6101,
         "query": "Palm Springs Aerial Tramway Valley Station",
         "photo": {
           "file": "tram.webp",
@@ -562,6 +614,8 @@
     "spots": [
       {
         "url": "https://www.santamonicapier.org/",
+        "lat": 34.0086,
+        "lng": -118.4986,
         "query": "Santa Monica Pier",
         "photo": {
           "file": "pier.webp",
@@ -585,6 +639,8 @@
     "spots": [
       {
         "url": "https://griffithobservatory.org/visit/",
+        "lat": 34.1183,
+        "lng": -118.3003,
         "query": "Griffith Observatory Los Angeles",
         "photo": {
           "file": "griffith.webp",
@@ -608,6 +664,8 @@
     "spots": [
       {
         "url": "https://www.flylax.com/sites/lax/files/documents/FS%20-%20Theme%20Building.pdf#page=1",
+        "lat": 33.9441,
+        "lng": -118.4024,
         "query": "Theme Building Los Angeles International Airport",
         "photo": {
           "file": "lax.webp",

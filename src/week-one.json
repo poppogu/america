@@ -6,6 +6,8 @@
     "spots": [
       {
         "name": "ドックワイラー・ステートビーチ",
+        "lat": 33.9307,
+        "lng": -118.4349,
         "query": "Dockweiler State Beach CA",
         "time": "30分",
         "tag": "散歩",
@@ -29,6 +31,8 @@
     "spots": [
       {
         "name": "ピーターセン自動車博物館",
+        "lat": 34.0625,
+        "lng": -118.361,
         "query": "Petersen Automotive Museum",
         "time": "90〜120分",
         "tag": "乗り物",
@@ -52,6 +56,8 @@
     "spots": [
       {
         "name": "ポイント・デューム",
+        "lat": 34.0023,
+        "lng": -118.8063,
         "query": "Point Dume Natural Preserve Malibu",
         "time": "30〜45分",
         "tag": "展望",
@@ -68,6 +74,8 @@
       },
       {
         "name": "スターンズ・ワーフ",
+        "lat": 34.4096,
+        "lng": -119.6855,
         "query": "Stearns Wharf Santa Barbara",
         "time": "60分",
         "tag": "港ごはん",
@@ -91,6 +99,8 @@
     "spots": [
       {
         "name": "モロベイのサウスTピア",
+        "lat": 35.3694,
+        "lng": -120.856,
         "query": "South T Pier Morro Bay CA",
         "time": "30〜45分",
         "tag": "野生動物",
@@ -107,6 +117,8 @@
       },
       {
         "name": "ハースト・キャッスル",
+        "lat": 35.6505,
+        "lng": -121.1863,
         "query": "Hearst Castle Visitor Center San Simeon",
         "time": "約2時間",
         "tag": "建築",
@@ -130,6 +142,8 @@
     "spots": [
       {
         "name": "ピエドラス・ブランカス",
+        "lat": 35.663,
+        "lng": -121.2571,
         "query": "Elephant Seal Vista Point San Simeon",
         "time": "20〜30分",
         "tag": "野生動物",
@@ -146,6 +160,8 @@
       },
       {
         "name": "ビクスビー・クリーク橋",
+        "lat": 36.3714,
+        "lng": -121.9022,
         "query": "Bixby Creek Bridge Big Sur",
         "time": "通過のみ",
         "tag": "走る道",
@@ -162,6 +178,8 @@
       },
       {
         "name": "モントレーベイ水族館",
+        "lat": 36.618,
+        "lng": -121.902,
         "query": "Monterey Bay Aquarium",
         "time": "2〜3時間",
         "tag": "海の生き物",
@@ -185,6 +203,8 @@
     "spots": [
       {
         "name": "ピジョン・ポイント灯台",
+        "lat": 37.1819,
+        "lng": -122.3939,
         "query": "Pigeon Point Light Station State Historic Park",
         "time": "20〜30分",
         "tag": "展望",
@@ -201,6 +221,8 @@
       },
       {
         "name": "バッテリー・イースト・ビスタ",
+        "lat": 37.8083,
+        "lng": -122.4725,
         "query": "Battery East Vista San Francisco",
         "time": "30分",
         "tag": "展望",
@@ -224,6 +246,8 @@
     "spots": [
       {
         "name": "アルカトラズ島",
+        "lat": 37.8065,
+        "lng": -122.4045,
         "query": "Pier 33 Alcatraz Landing San Francisco",
         "time": "3〜4時間",
         "tag": "歴史",
@@ -240,6 +264,8 @@
       },
       {
         "name": "フェリービルディング",
+        "lat": 37.7958,
+        "lng": -122.3938,
         "query": "Ferry Building Marketplace San Francisco",
         "time": "45〜60分",
         "tag": "港ごはん",
