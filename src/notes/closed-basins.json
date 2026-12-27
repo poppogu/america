@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "topic": "地質",
+  "title": "モノ湖の塔とボンネビルの白い平原",
+  "summary": "水と鉱物が残した二つの景色。",
+  "spots": [
+    "mono",
+    "salt"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "モノ湖のトゥファは、カルシウムを含む湧き水が湖水と混ざり、炭酸カルシウムが沈殿してできた。湖の中で育った塔が水面の低下によって露出する。水際から離れた場所にも塔があることに注目したい。",
+    "ボンネビル塩原の周辺には、かつて巨大なボンネビル湖が広がっていた。現在の塩原では、地下水が運んだ鉱物が水分の蒸発によって地表に残る。モノ湖では岩の形を、ボンネビルでは地表の広がりを見比べる。"
+  ],
+  "sources": [
+    {
+      "label": "USGS・モノ盆地の地質",
+      "url": "https://pubs.usgs.gov/of/1989/0528/report.pdf#page=88"
+    },
+    {
+      "label": "BLM・ボンネビル塩原の解説",
+      "url": "https://www.blm.gov/sites/default/files/documents/files/utah_bonnevillesaltflats_brochure.pdf"
+    }
+  ]
+}

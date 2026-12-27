@@ -1,0 +1,62 @@
+{
+  "kind": "ride",
+  "topic": "レンタル",
+  "title": "車種・補償・ロードサービスの見積もり",
+  "summary": "比較するのは日額より30日間の総額と故障時の条件。",
+  "spots": [
+    "petersen",
+    "pier"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "ロサンゼルスで借りる候補を選ぶときは、低速での取り回し、荷物を載せた状態での足つき、サドルバッグの使いやすさを比べる。比較表は米国向け2026年モデルの公称走行時重量をkgに換算した参考値。貸出車の年式や装備、在庫は店舗に確認する。",
+    "店舗に見積もりを依頼したら、車両の損害・盗難、第三者への賠償、本人の医療・搬送、ロードサービスの適用範囲を各契約で確認する。免責額とデポジット、州境を越える条件、未舗装路、故障時の承認手順、代替車、返却期限も書面に残す。",
+    "受け取り時は既存の傷、車両番号、燃料残量を撮影する。指定燃料と緊急連絡先をメモし、TANAXバッグを積んだ状態で固定ベルトが排気管・車輪・灯火に干渉しないか確認する。"
+  ],
+  "sources": [
+    {
+      "label": "EagleRider・レンタルと補償のFAQ",
+      "url": "https://www.eaglerider.com/faqs"
+    },
+    {
+      "label": "Harley-Davidson・Heritage Classicの仕様",
+      "url": "https://www.harley-davidson.com/us/en/motorcycles/2026/heritage-classic.html"
+    },
+    {
+      "label": "Harley-Davidson・Low Rider STの仕様",
+      "url": "https://www.harley-davidson.com/us/en/motorcycles/2026/low-rider-st.html"
+    },
+    {
+      "label": "Harley-Davidson・Street Glideの仕様",
+      "url": "https://www.harley-davidson.com/us/en/motorcycles/2026/street-glide.html"
+    }
+  ],
+  "phrases": [
+    "What is the deductible, and do I need your approval before arranging a tow?"
+  ],
+  "comparison": {
+    "heading": "ハーレー3車種を比べる",
+    "columns": [
+      "モデル",
+      "車両重量の目安",
+      "試乗時に見るところ"
+    ],
+    "rows": [
+      [
+        "Heritage Classic",
+        "約326kg",
+        "着脱式風防と左右のバッグ。荷物を載せて押し引きできるか。"
+      ],
+      [
+        "Low Rider ST",
+        "約323kg",
+        "固定式フェアリング。足の着き方と荷物の積みやすさ。"
+      ],
+      [
+        "Street Glide",
+        "約368kg",
+        "防風装備と長距離での姿勢。低速の取り回しと傾いた路面での停車。"
+      ]
+    ]
+  }
+}

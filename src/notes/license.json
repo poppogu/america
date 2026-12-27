@@ -1,0 +1,32 @@
+{
+  "kind": "ride",
+  "topic": "免許",
+  "title": "日本の免許で借りるための準備",
+  "summary": "車種を決める前に、二輪区分と持参書類を確認する。",
+  "spots": [
+    "petersen",
+    "lax"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "国内免許の二輪区分が借りる車種をカバーするかを確認し、東京都で国外運転免許証を申請する。発行日から1年間が有効期間で、国内免許の有効期限も合わせて確認する。",
+    "借りる店舗には、国内免許証の現物、国外運転免許証の二輪区分、旅券、支払い用カードの受け付け条件を書面で聞く。外務省は、州の法令によって運転できる範囲や国内免許提示の条件が異なり得ると案内している。"
+  ],
+  "sources": [
+    {
+      "label": "警視庁・国外運転免許証取得手続",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/kokugai/kokugai01.html"
+    },
+    {
+      "label": "外務省・国外運転免許証について",
+      "url": "https://www.mofa.go.jp/mofaj/toko/kaigai/licence/index.html"
+    },
+    {
+      "label": "EagleRider・持参書類",
+      "url": "https://www.eaglerider.com/faqs"
+    }
+  ],
+  "phrases": [
+    "I hold a Japanese motorcycle license. Will you accept it with my International Driving Permit?"
+  ]
+}

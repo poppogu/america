@@ -1,12 +1,10 @@
 import {useEffect,useRef,useState} from 'react'
-import coast from './week-one.json'
-import inland from './inland.json'
-import {weeks,points} from './trip.json'
+import {destinations,mapUrl} from './destinations'
+import {points} from './trip.json'
 import './map.css'
 
 type XY={x:number,y:number}
 const edges=[0,5,13,21,30]
-const guide=[...coast,...inland]
 const clamp=(v:number,min:number,max:number)=>Math.max(min,Math.min(max,v))
 
 // Normalized Web Mercator, shared by the tile grid, route and marker anchors.
@@ -34,8 +32,7 @@ function layout(anchors:XY[],width:number,height:number){
 }
 
 export function WeekMap({week}:{week:number}){
-  const stops=guide.filter(d=>d.day>=weeks[week].start&&d.day<(weeks[week+1]?.start??Infinity))
-    .flatMap(d=>d.spots.map(s=>({...s,day:d.day,...project(s.lat,s.lng)})))
+  const stops=destinations.filter(s=>s.week===week+1).map(s=>({...s,...project(s.lat,s.lng)}))
   const route=points.slice(edges[week],edges[week+1]+1).map(([lng,lat])=>project(+lat,+lng))
   const frame=useRef<HTMLDivElement>(null)
   const [size,setSize]=useState({width:0,height:0})
@@ -126,8 +123,9 @@ export function WeekMap({week}:{week:number}){
       {current.tag} · {current.time}
       <div className="map-links">
         <button onClick={()=>setView({x:current.x,y:current.y,z:13})}>周辺を拡大</button>
+        <a href={'#place-'+current.id}>立ち寄り先の詳細 →</a>
         <a href={'#day'+current.day}>日程を見る →</a>
-        <a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(current.query)}>Google Maps ↗</a>
+        <a href={mapUrl(current.query)}>Google Maps ↗</a>
       </div></div>
     </div>
     <div className="map-caption">番号を選んで写真を表示。破線は主な経由地を結ぶ概略で、ピンは見学場所・入口などの目安です。</div>

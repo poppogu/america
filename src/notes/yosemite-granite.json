@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "topic": "地質",
+  "title": "氷河が削ったヨセミテの谷",
+  "summary": "同じ谷を西から、上から、高原から見る。",
+  "spots": [
+    "tunnel",
+    "glacier",
+    "tenaya"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "谷をつくる花崗岩は、地下でマグマがゆっくり冷えて結晶になった岩。川と氷河が長い時間をかけて岩を削り、ヨセミテ・バレーの急な壁と広い谷底が形づくられた。",
+    "トンネルビューで谷の左右と奥行きをつかみ、翌日はグレイシャー・ポイントから壁の高さを見下ろす。タイオガロードのテナヤ湖では、水際の丸みを帯びた岩肌にも目を向けたい。"
+  ],
+  "sources": [
+    {
+      "label": "NPS・ヨセミテの花崗岩",
+      "url": "https://www.nps.gov/yose/learn/nature/granite.htm"
+    },
+    {
+      "label": "NPS・ヨセミテの岩の地形",
+      "url": "https://home.nps.gov/yose/planyourvisit/formations.htm"
+    }
+  ]
+}

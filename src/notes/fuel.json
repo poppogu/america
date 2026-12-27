@@ -1,0 +1,29 @@
+{
+  "kind": "ride",
+  "topic": "給油",
+  "title": "セルフ給油と砂漠の次の一軒",
+  "summary": "受け取ったバイクで一度給油し、航続距離を見積もる。",
+  "spots": [
+    "salt",
+    "skull",
+    "oatman"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "ポンプでカードまたは店内先払いを選び、契約で指定された燃料を選択する。米国のポンプに表示されるオクタン価はAKI表記なので、日本で見慣れた数値だけで判断せず、給油口や説明書を照合する。郵便番号入力でカードが通らなければ、店員にポンプ番号と先払い金額を伝える。",
+    "I-80やモハーヴェでは、次の給油所を街名で決めて営業時間も確認する。旅の最初に実測した消費量から余裕を取り、閉店や予定変更があっても次の街まで走れるか判断する。給油時に飲料水も補充する。"
+  ],
+  "sources": [
+    {
+      "label": "米国EIA・オクタン価の表示",
+      "url": "https://www.eia.gov/energyexplained/gasoline/octane-in-depth.php"
+    },
+    {
+      "label": "NPS・砂漠での走行と備え",
+      "url": "https://home.nps.gov/deva/planyourvisit/safety.htm"
+    }
+  ],
+  "phrases": [
+    "Could I prepay forty dollars on pump number six?"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "kind": "ride",
+  "topic": "道路・天候",
+  "title": "前夜と出発前に確認する4区間",
+  "summary": "前夜に代替経路を見て、朝に規制と到着時刻を更新する。",
+  "spots": [
+    "bixby",
+    "tenaya",
+    "redpass",
+    "zion"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "ビッグサーはCaltransの州道1号情報。タイオガロードはヨセミテのNPS道路情報。レッドマウンテン峠のUS-550はCOtrip。ザイオンの東西通り抜けとトンネル周辺はNPSの現況欄を確認する。",
+    "タイオガロードが閉まれば東側の宿までの移動日を見直す。US-550で視界が悪い日や砂漠区間で予定が押した日は、観光を減らすか滞在を延ばす。移動前に給油できる街、水を買える場所、宿の到着期限を合わせて確認する。"
+  ],
+  "sources": [
+    {
+      "label": "Caltrans・州道1号",
+      "url": "https://roads.dot.ca.gov/?lang=en&roadnumber=1"
+    },
+    {
+      "label": "NPS・ヨセミテ現況",
+      "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm"
+    },
+    {
+      "label": "COtrip・コロラド道路情報",
+      "url": "https://www.cotrip.org/"
+    },
+    {
+      "label": "NPS・ザイオン現況",
+      "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    }
+  ],
+  "phrases": [
+    "Is this road open all the way through to the east entrance?"
+  ]
+}

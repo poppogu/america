@@ -1,0 +1,26 @@
+{
+  "kind": "story",
+  "topic": "生態",
+  "title": "ラッコの先にケルプの森を見る",
+  "summary": "モロベイと水族館を続けて楽しむ。",
+  "spots": [
+    "otter",
+    "kelp",
+    "seals"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "ラッコはウニを食べる。ウニが増えてケルプを食べすぎると森が失われやすくなるため、ラッコは沿岸の生態系を支える存在として知られる。モロベイでは岸から観察し、食事や毛づくろいの動きを追ってみたい。",
+    "モントレーベイ水族館ではケルプの間にできる空間を見比べる。ダイビングのときのように視点を水面近く・中層・岩場に分けると、同じ水槽の中で魚がどこを好むかが見えやすい。"
+  ],
+  "sources": [
+    {
+      "label": "NPS・ラッコの役割",
+      "url": "https://www.nps.gov/im/sean/seaotters.htm"
+    },
+    {
+      "label": "モントレーベイ水族館・ケルプの森",
+      "url": "https://www.montereybayaquarium.org/visit/exhibits/kelp-forest"
+    }
+  ]
+}

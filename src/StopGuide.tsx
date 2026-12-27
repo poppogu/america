@@ -1,10 +1,8 @@
 import {useState} from 'react'
-import inland from './inland.json'
-import coast from './week-one.json'
+import {guideDays,destinationId,mapUrl} from './destinations'
 import {days,weeks} from './trip.json'
 import './coast.css'
 
-const allDays=[...coast,...inland]
 const regions=[
   ['coast','PACIFIC COAST','海沿いの寄り道',5],
   ['sierra','SIERRA & GREAT BASIN','山と湖の寄り道',10],
@@ -15,7 +13,7 @@ const regions=[
 export function StopGuide({day,week=0}:{day?:number,week?:number}){
   const index=day ? weeks.filter(w=>w.start<=day).length-1 : week
   const [id,region,title,initial]=regions[index]
-  const guide=allDays.slice(weeks[index].start-1,(weeks[index+1]?.start??days.length+1)-1)
+  const guide=guideDays.slice(weeks[index].start-1,(weeks[index+1]?.start??days.length+1)-1)
   const [selected,setSelected]=useState<number>(initial)
   const n=day??selected
   const entry=guide.find(g=>g.day===n)
@@ -42,8 +40,8 @@ export function StopGuide({day,week=0}:{day?:number,week?:number}){
             <a href={"./coast/"+s.photo.file} target="_blank" rel="noreferrer"><img loading="lazy" src={"./coast/"+s.photo.file} alt={s.name+"の写真を拡大"}/></a>
             <figcaption><a href={s.photo.url}>{s.photo.author}</a> · <a href={s.photo.terms}>{s.photo.license}</a> · 縮小表示</figcaption>
           </figure>
-          <h4>{s.name}</h4><p>{s.body}</p>
-          <div className="out"><a href={'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.query)}>地図 ↗</a>
+          <h4><a href={'#place-'+destinationId(s)}>{s.name} →</a></h4><p>{s.body}</p>
+          <div className="out"><a href={mapUrl(s.query)}>地図 ↗</a>
           <a href={s.url}>{s.source} ↗</a></div>
         </div>)}</div>
       <div className="coast-foot">2026.12.27 調査　／　滞在時間は計画の目安。運行・規制・予約条件は出発前に再確認。
@@ -54,10 +52,10 @@ export function StopGuide({day,week=0}:{day?:number,week?:number}){
 }
 
 export function StopPhotos({day}:{day:number}){
-  const entry=allDays.find(g=>g.day===day)
+  const entry=guideDays.find(g=>g.day===day)
   if(!entry) return null
   return <div className="stop-grid">
-    {entry.spots.map(s=><a key={s.query} href={'#day'+day}>
+    {entry.spots.map(s=><a key={s.query} href={'#place-'+destinationId(s)}>
       <img loading="lazy" src={'./coast/'+s.photo.file} alt=""/>
       <strong>{s.name}</strong>
     </a>)}

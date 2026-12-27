@@ -5,7 +5,8 @@ React + TypeScript + Vite で生成する静的サイト。Node.js 22 で npm in
 ## コンテンツ
 
 - src/trip.json に旅程、費用、準備、写真情報、地図座標を収録。出発日とチェック状態は閲覧ブラウザに保存。
-- src/notes/bonneville.json を参考にテーマごとに小文字英数字とハイフンの JSON ファイルを作る。days は1始まり、全体記事は空配列。ファイル名が記事URLになる。記事一覧と関連日はビルド時に自動で取り込まれる。
+- 各スポットの基本情報は src/week-one.json と src/inland.json。src/destination-details.json に写真のファイル名から拡張子を除いたキーで見どころと訪問メモを追加する。
+- src/notes/ の記事は、kind が story なら読み物、ride ならバイク旅ガイドに表示される。spots にスポットのキーを書くと、立ち寄り先と当日の旅程から記事へリンクされる。既存の調査メモは days（1始まり）で旅程と紐づく。
 - このチャットで「反映して」と依頼すると AGENTS.md の手順で更新する。サイト自身はチャット履歴にアクセスしない。
 
 ## GitHub Pages

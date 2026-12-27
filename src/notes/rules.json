@@ -1,0 +1,41 @@
+{
+  "kind": "ride",
+  "topic": "交通ルール",
+  "title": "5州をまたぐ時の車線と装備",
+  "summary": "同じ旅の中でルールが変わる。車線を保つ運転で統一すると判断が減る。",
+  "spots": [
+    "reno",
+    "redpass",
+    "oatman"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "カリフォルニアはレーンスプリッティングを制度上認めている。ネバダでは隣接車線の車の間を走ることが禁止され、コロラドの例外は停止中の車列を対象とした条件付きのフィルタリング。ユタとアリゾナにも州独自の条件があるため、出発直前に各州の法令と現地の標識を確認する。",
+    "5州で使う装備は、適合表示のあるヘルメット、目の保護、グローブ、くるぶしを覆う靴を基準に揃える。通過州の装備要件は個別に確認し、走行中は速度表示がmphであることと右側通行を毎朝意識する。"
+  ],
+  "sources": [
+    {
+      "label": "California Highway Patrol・二輪のルール",
+      "url": "https://www.chp.ca.gov/Programs-Services/Programs/California-Motorcyclist-Safety"
+    },
+    {
+      "label": "Nevada DMV・二輪ハンドブック",
+      "url": "https://dmv.nv.gov/pdfforms/dlbookmotorcycle.pdf#page=6"
+    },
+    {
+      "label": "Utah Highway Safety Office・州法更新",
+      "url": "https://highwaysafety.utah.gov/2025-legislative-update/"
+    },
+    {
+      "label": "Colorado DOT・レーンフィルタリング",
+      "url": "https://www.codot.gov/safety/motorcycle/lanefiltering"
+    },
+    {
+      "label": "Arizona州議会・二輪の車線規則",
+      "url": "https://www.azleg.gov/ars/28/00903.htm"
+    }
+  ],
+  "phrases": [
+    "Is there a designated area for motorcycle parking?"
+  ]
+}

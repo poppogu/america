@@ -1,8 +1,9 @@
 import {useState,useEffect} from 'react'
 import {createRoot} from 'react-dom/client'
-import {Notes,NotePage} from './notes'
+import {Notes,NotePage,NoteIndex} from './notes'
 import {days,weeks,gear,tasks,photos,budget,points,boundaries} from './trip.json'
 import './style.css'
+import {DestinationIndex,DestinationPage} from './DestinationPages'
 import {WeekMap} from './WeekMap'
 import {Fragment} from "react"
 import {StopGuide,StopPhotos} from './StopGuide'
@@ -83,7 +84,13 @@ function Home(){
   return <><header><div><small>LOS ANGELES　/　ROUND TRIP</small><h1>THE WEST<br/>LOOP.</h1>
     <p>ハーレーで巡る、アメリカ西部{days.length}日間。</p><small>{distance(days)}　 /　 CA · NV · UT · CO · AZ</small>
     <br/><a href={photos[0].url}>{photos[0].credit}</a></div></header>
-    <main><RouteMap/><label>出発日（仮） <input type="date" value={date} onChange={e=>setDate(e.target.value)}/></label>
+    <main>
+      <div className="site-guides" aria-label="旅のガイド">
+        <a href="#destinations">立ち寄り先 →<span>写真・見どころ・滞在時間</span></a>
+        <a href="#stories">旅先を深掘り →<span>地形・生態・歴史・文化</span></a>
+        <a href="#motorcycle">バイク旅ガイド →<span>免許・レンタル・給油・交通ルール</span></a>
+      </div>
+      <RouteMap/><label>出発日（仮） <input type="date" value={date} onChange={e=>setDate(e.target.value)}/></label>
       {weeks.map((w,i)=><Week key={w.start} index={i} date={date}/>)}
       <Notes/>
       <article id="prep"><h2>旅の準備</h2>
@@ -103,9 +110,18 @@ function App(){
   },[])
   useEffect(()=>{(document.getElementById(hash)??document.body).scrollIntoView()},[hash])
   const n=Number(hash.match(/^day(\d+)$/)?.[1])
+  let page
+  if(days[n-1]) page=<Day n={n}/>
+  else if(hash==='destinations') page=<DestinationIndex/>
+  else if(hash==='stories') page=<NoteIndex kind="story"/>
+  else if(hash==='motorcycle') page=<NoteIndex kind="ride"/>
+  else if(hash.startsWith('place-')) page=<DestinationPage id={hash.slice(6)}/>
+  else if(hash.startsWith('note-')) page=<NotePage id={hash.slice(5)}/>
+
   return <><nav id="top"><a href="#top">◆ THE WEST LOOP</a>
     {weeks.map((_,i)=><a key={i} href={'#w'+i}>Week {i+1}</a>)}
-    <a href="#notes">調査メモ</a><a href="#prep">準備</a></nav>
-    {days[n-1]?<main><Day n={n}/></main>:hash.startsWith('note-')?<main><NotePage id={hash.slice(5)}/></main>:<Home/>}</>
+    <a href="#destinations">立ち寄り先</a><a href="#stories">読み物</a>
+    <a href="#motorcycle">バイク旅</a><a href="#prep">準備</a></nav>
+    {page?<main key={hash}>{page}</main>:<Home/>}</>
 }
 createRoot(document.getElementById('root')!).render(<App/>)

@@ -1,0 +1,33 @@
+{
+  "kind": "ride",
+  "topic": "故障・事故",
+  "title": "故障・事故に備える連絡メモ",
+  "summary": "圏外になる前に、契約先の番号と現在地を確認する方法を保存する。",
+  "spots": [
+    "salt",
+    "redpass",
+    "skull"
+  ],
+  "date": "2026-12-27",
+  "paragraphs": [
+    "出発前に、店舗、契約上のロードサービス、保険会社を端末に保存する。紙にも控え、オフライン地図で道路番号、進行方向、最寄りの町を確認できるようにする。",
+    "故障時は周囲の安全を確保し、負傷や差し迫った危険がある場合は911。車両の移動やレッカーを手配する前に、緊急時を除き、契約上の窓口に連絡して承認手順を確認する。事故や盗難では現場で無理に対応せず、警察とレンタル会社の案内に従い、保険請求の記録を残す。"
+  ],
+  "sources": [
+    {
+      "label": "米国911.gov・緊急通報",
+      "url": "https://www.911.gov/calling-911/"
+    },
+    {
+      "label": "EagleRider・ロードサービスFAQ",
+      "url": "https://www.eaglerider.com/faqs"
+    },
+    {
+      "label": "NPS・砂漠の安全情報",
+      "url": "https://home.nps.gov/deva/planyourvisit/safety.htm"
+    }
+  ],
+  "phrases": [
+    "My rental motorcycle has broken down. I'm on US-550, near mile marker __. I need roadside assistance."
+  ]
+}
