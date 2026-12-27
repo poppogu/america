@@ -1,0 +1,24 @@
+.coast{background:#163c40;color:#fff9e8;padding:clamp(16px,3vw,36px);margin:30px 0}
+.coast>b,.coast a{color:#ffda96}
+.coast h3{margin:12px 0;font-size:clamp(19px,2.4vw,27px);line-height:1.5}
+.coast p{margin:8px 0 16px;max-width:60em}
+.coast-days,.stops{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.coast-days{grid-template-columns:repeat(7,1fr);gap:4px;margin:18px 0 26px}
+.coast-days button{border:1px solid #668588;font-size:12px;padding:9px 3px}
+.coast-days span{display:block;font:bold 14px monospace;margin-bottom:4px}
+.coast-days [aria-pressed=true]{background:#ffda96;color:#162e32}
+.coast-days button:hover{border-color:#ffda96}
+.stop{display:flex;flex-direction:column;background:#fff9e9;color:#163c40;padding:20px}
+.stop h4{margin:12px 0 0;font-size:18px}
+.stop p{font-size:15px}
+.stop div{font-size:13px}
+.stop span{float:right}
+.out,.coast-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.out{margin-top:auto;border-top:1px solid #ddd3ba;padding-top:12px}
+.stop a{color:#943517;font-weight:bold}
+.coast a:hover{text-decoration:underline}
+.coast-foot{margin-top:20px;font-size:12px}
+.coast-foot a,.road{font-size:15px}
+.road{display:inline-block;margin-bottom:18px}
+@media(max-width:900px){.coast-days{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.coast-days{grid-template-columns:repeat(2,1fr)}.coast-days span{display:inline;margin-right:5px;font-size:11px}.coast-days button{font-size:11px}.coast{margin-inline:-3vw}}

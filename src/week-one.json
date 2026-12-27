@@ -1,0 +1,168 @@
+[
+  {
+    "day": 1,
+    "title": "到着日は、空港の向こうの海へ",
+    "tip": "荷物を宿に預けてから、明るいうちに往復できる場合だけ。遅い便ならそのまま休もう。",
+    "spots": [
+      {
+        "name": "ドックワイラー・ステートビーチ",
+        "query": "Dockweiler State Beach CA",
+        "time": "30分",
+        "tag": "散歩",
+        "body": "LAXのすぐそばで、波音に離着陸の音が混じる。西の水平線を眺めながら砂浜を短く往復。初日の移動は配車で。",
+        "source": "ロサンゼルス郡",
+        "url": "https://beaches.lacounty.gov/dockweiler-beach/"
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "title": "ハーレーを受け取って、機械を見に行く",
+    "tip": "まず積載した状態で近場を試走。市街地の移動が負担なら、博物館は返却後のDay 29に回す。",
+    "spots": [
+      {
+        "name": "ピーターセン自動車博物館",
+        "query": "Petersen Automotive Museum",
+        "time": "90〜120分",
+        "tag": "乗り物",
+        "body": "目当ては地下収蔵庫「The Vault」。300台以上の車やバイクが並ぶ。年代によって変わるフレームやエンジンの収め方を見比べたい。Vault付きの入場条件を確認。",
+        "source": "Petersen",
+        "url": "https://petersen.org/pages/petersen-exhibit/the-vault"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "title": "海岸線を北へ、岬から桟橋まで",
+    "tip": "昼に岬、夕方に港町。マリブで駐車場所を探し回るより、サンタバーバラの夕景に時間を残す。",
+    "spots": [
+      {
+        "name": "ポイント・デューム",
+        "query": "Point Dume Natural Preserve Malibu",
+        "time": "30〜45分",
+        "tag": "展望",
+        "body": "太平洋に突き出した岬で、走ってきた海岸線を高い位置から振り返る。崖上の駐車枠はごく少数。満車ならそのまま北へ。",
+        "source": "州立公園",
+        "url": "https://www.parks.ca.gov/?page_id=623"
+      },
+      {
+        "name": "スターンズ・ワーフ",
+        "query": "Stearns Wharf Santa Barbara",
+        "time": "60分",
+        "tag": "港ごはん",
+        "body": "宿にバイクを置いて木造桟橋へ。先端から街と山を眺め、夕食は桟橋の店でフィッシュ＆チップスを。",
+        "source": "桟橋の飲食店",
+        "url": "https://stearnswharf.org/member-category/restaurants/"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "title": "ラッコの港と、丘の上の城",
+    "tip": "城の予約時刻から逆算して港の散歩時間を決める。城は宿のあるカンブリアを一度通り過ぎる位置。往復分も見込もう。",
+    "spots": [
+      {
+        "name": "モロベイのサウスTピア",
+        "query": "South T Pier Morro Bay CA",
+        "time": "30〜45分",
+        "tag": "野生動物",
+        "body": "港の遊歩道から、水面に浮かぶラッコを探す。岸から双眼鏡で、毛づくろいや食事の様子を観察。出会えなくてもモロロックを背景にひと休み。",
+        "source": "Visit Morro Bay",
+        "url": "https://www.morrobay.org/things-to-dox/outdoors/wildlife-viewing/"
+      },
+      {
+        "name": "ハースト・キャッスル",
+        "query": "Hearst Castle Visitor Center San Simeon",
+        "time": "約2時間",
+        "tag": "建築",
+        "body": "初回は大広間やダイニングを巡る Grand Rooms Tour。公式のツアーは70分、階段は約140段。受付と移動に余裕を取り、歩きやすい靴で。",
+        "source": "城の公式ツアー",
+        "url": "https://hearstcastle.org/tour/grand-rooms-tour/"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "title": "ビッグサーは、走る時間を主役に",
+    "tip": "前夜と朝に州道1号の通行状況を確認。分断時はカンブリアから州道46号で内陸へ出てUS-101を北上する案に切り替え、海沿いの予定を削る。",
+    "spots": [
+      {
+        "name": "ピエドラス・ブランカス",
+        "query": "Elephant Seal Vista Point San Simeon",
+        "time": "20〜30分",
+        "tag": "野生動物",
+        "body": "9月から秋にかけて若いキタゾウアザラシが海から戻る。朝の短い休憩に展望エリアから観察。浜には下りず、見られたら幸運くらいで。",
+        "source": "Friends of the Elephant Seal",
+        "url": "https://elephantseal.org/september-november/"
+      },
+      {
+        "name": "ビクスビー・クリーク橋",
+        "query": "Bixby Creek Bridge Big Sur",
+        "time": "通過のみ",
+        "tag": "走る道",
+        "body": "谷をまたぐコンクリートアーチと断崖の海岸線が見どころ。橋周辺には駐車規制の案内がある。撮影のための停車を前提にせず、北上しながら橋を渡ろう。",
+        "source": "See Monterey",
+        "url": "https://www.seemonterey.com/destinations/big-sur/bixby-bridge/"
+      },
+      {
+        "name": "モントレーベイ水族館",
+        "query": "Monterey Bay Aquarium",
+        "time": "2〜3時間",
+        "tag": "海の生き物",
+        "body": "海沿いを走ったあと、その海の中をのぞく。高さ約8.5mのケルプの森で、群れるイワシとヒョウモンザメの泳ぐ層を見比べたい。到着が遅ければ翌朝へ。",
+        "source": "水族館の展示案内",
+        "url": "https://www.montereybayaquarium.org/visit/exhibits/kelp-forest"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "title": "灯台で小休止、最後は赤い橋へ",
+    "tip": "水族館を朝に回したら灯台は短めに。市内で暗くなる前に宿に着きたい日は、橋の展望を翌日に回す。",
+    "spots": [
+      {
+        "name": "ピジョン・ポイント灯台",
+        "query": "Pigeon Point Light Station State Historic Park",
+        "time": "20〜30分",
+        "tag": "展望",
+        "body": "サンタクルーズから海沿いを北上する途中の休憩地。灯台の裏の展望デッキへ続く木道で脚を伸ばす。塔内の見学は予定に入れない。",
+        "source": "州立公園",
+        "url": "https://parks.ca.gov/AccessibleFeatures/Details/533"
+      },
+      {
+        "name": "バッテリー・イースト・ビスタ",
+        "query": "Battery East Vista San Francisco",
+        "time": "30分",
+        "tag": "展望",
+        "body": "ゴールデンゲートブリッジを南側から望む。橋を渡らずに赤い鉄骨と湾を一緒に見られるのが魅力。霧が深ければ翌日の候補に。",
+        "source": "公園保全団体",
+        "url": "https://www.parksconservancy.org/content/new-battery-east-vista-golden-gate-bridge-presidio"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "title": "バイクを置いて、船で監獄島へ",
+    "tip": "船を予約するなら午前中に。午後は海沿いで昼食を取り、洗濯と翌日の山越えの準備に時間を残す。",
+    "spots": [
+      {
+        "name": "アルカトラズ島",
+        "query": "Pier 33 Alcatraz Landing San Francisco",
+        "time": "3〜4時間",
+        "tag": "歴史",
+        "body": "出発はPier 33。湾の上から街を振り返り、島では独房棟へ。国立公園の年間パスでもフェリーは別料金。NPSが案内する正規運航会社で運航日と残席を確認。",
+        "source": "米国国立公園局",
+        "url": "https://www.nps.gov/alca/planyourvisit/fees.htm"
+      },
+      {
+        "name": "フェリービルディング",
+        "query": "Ferry Building Marketplace San Francisco",
+        "time": "45〜60分",
+        "tag": "港ごはん",
+        "body": "帰りの桟橋からエンバーカデロを南へ。マーケットで気になる店を一つ選び、湾を眺めて昼休み。船が取れない日はここから街歩きを始めよう。",
+        "source": "マーケットの店舗一覧",
+        "url": "https://www.ferrybuildingmarketplace.com/shops_categories/restaurants-cafes/"
+      }
+    ]
+  }
+]
